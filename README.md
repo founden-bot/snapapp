@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12">Mac App Store</a> ·
+  <a href="https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github">Mac App Store</a> ·
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
   <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a>
 </p>
@@ -35,6 +35,17 @@ Every snip is also saved as a full-resolution PNG in `Pictures/SnapApp`, named a
 | Snips folder | Desktop, unless you change it | Pictures/SnapApp, saved automatically |
 
 More shortcuts: [every built-in Mac screenshot shortcut](https://snapapp.im/mac-screenshot-shortcuts?utm_source=github&utm_medium=readme&utm_campaign=repo).
+
+## Guides
+
+- [Blur a screenshot on Mac](https://snapapp.im/blur-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): hide names, numbers and faces, and when to redact instead
+- [Annotate a screenshot on Mac](https://snapapp.im/annotate-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): arrows, boxes, text and highlights
+- [Where Mac screenshots go](https://snapapp.im/blog/where-do-screenshots-go-on-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): find, move and rename them
+- [ShareX for Mac](https://snapapp.im/sharex-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): what to use on a Mac instead
+- [Lightshot on Apple silicon Macs](https://snapapp.im/lightshot-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): does it still work, and the alternatives
+- [Greenshot for Mac](https://snapapp.im/greenshot-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): and what to use instead
+- [Skitch alternative for Mac](https://snapapp.im/skitch-alternative-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): for Skitch's arrows and boxes
+- [Mac App Store apps that stop working in macOS 28](https://snapapp.im/macos-28-intel-apps?utm_source=github&utm_medium=readme&utm_campaign=repo): the Intel-only apps, checked one by one
 
 ## Snipping on a Mac: common questions
 
@@ -75,7 +86,7 @@ SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text 
 
 ## Download
 
-- **Mac App Store:** [SnapApp: Snipping Tool](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12), updated through the App Store.
+- **Mac App Store:** [SnapApp: Snipping Tool](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github), updated through the App Store.
 - **Direct download:** the ZIP on the [latest release](https://github.com/founden-bot/snapapp/releases/latest), signed with a Developer ID and notarized by Apple. Unzip it and move SnapApp into Applications. It checks for updates and installs them itself.
 
 Requirements: macOS 14 Sonoma or later, Apple silicon or Intel. The interface speaks English, Czech, Danish, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil and Portugal), Russian, Spanish, Swedish, Turkish and Ukrainian.
