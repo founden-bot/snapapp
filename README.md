@@ -39,14 +39,14 @@ More shortcuts: [every built-in Mac screenshot shortcut](https://snapapp.im/mac-
 ## Guides
 
 - [PicPick for Mac](https://snapapp.im/picpick-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): PicPick is Windows-only, so here is each habit on a Mac
-- [Print Screen on Mac](https://snapapp.im/print-screen-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): the Mac keys for every Windows Print Screen key
-- [Snip & Sketch for Mac](https://snapapp.im/snip-and-sketch-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): every Snip & Sketch habit, the Mac way
-- [Copy text from a screenshot on Mac](https://snapapp.im/copy-text-from-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): Live Text in Preview, or straight from the snip
+- [Print Screen on Mac](https://snapapp.im/print-screen-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): the Mac keys for every Windows Print Screen key ([video](https://youtu.be/b0Q2NQlhfHc))
+- [Snip & Sketch for Mac](https://snapapp.im/snip-and-sketch-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): every Snip & Sketch habit, the Mac way ([video](https://youtu.be/9WtiNW_522w))
+- [Copy text from a screenshot on Mac](https://snapapp.im/copy-text-from-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): Live Text in Preview, or straight from the snip ([video](https://youtu.be/N4vSCPe2sw4))
 - [Crop a screenshot on Mac](https://snapapp.im/crop-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): in Markup or Preview, or capture only the area
 - [Screenshot an open menu or hover state on Mac](https://snapapp.im/screenshot-menu-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): menus, tooltips and hover states
-- [Numbered steps on a Mac screenshot](https://snapapp.im/numbered-steps-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): for how-tos and bug reports
-- [Blur a screenshot on Mac](https://snapapp.im/blur-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): hide names, numbers and faces, and when to redact instead
-- [Annotate a screenshot on Mac](https://snapapp.im/annotate-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): arrows, boxes, text and highlights
+- [Numbered steps on a Mac screenshot](https://snapapp.im/numbered-steps-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): for how-tos and bug reports ([video](https://youtu.be/QXw69ZF8HfU))
+- [Blur a screenshot on Mac](https://snapapp.im/blur-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): hide names, numbers and faces, and when to redact instead ([video](https://youtu.be/HpmjcuDyfXg))
+- [Annotate a screenshot on Mac](https://snapapp.im/annotate-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): arrows, boxes, text and highlights ([video](https://youtu.be/y_yRPRCed1k))
 - [Where Mac screenshots go](https://snapapp.im/blog/where-do-screenshots-go-on-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): find, move and rename them
 - [ShareX for Mac](https://snapapp.im/sharex-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): what to use on a Mac instead
 - [Lightshot on Apple silicon Macs](https://snapapp.im/lightshot-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): does it still work, and the alternatives
