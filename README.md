@@ -46,6 +46,8 @@ More shortcuts: [every built-in Mac screenshot shortcut](https://snapapp.im/mac-
 - [Screenshot an open menu or hover state on Mac](https://snapapp.im/screenshot-menu-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): menus, tooltips and hover states
 - [Numbered steps on a Mac screenshot](https://snapapp.im/numbered-steps-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): for how-tos and bug reports ([video](https://youtu.be/QXw69ZF8HfU))
 - [Blur a screenshot on Mac](https://snapapp.im/blur-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): hide names, numbers and faces, and when to redact instead ([video](https://youtu.be/HpmjcuDyfXg))
+- [Redact a screenshot on Mac](https://snapapp.im/redact-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): black out what must not be read, and why a blur is not always enough
+- [SnapApp for support and IT teams](https://snapapp.im/support-teams-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): check redaction on two Macs, then seats through Apple Business Manager
 - [Annotate a screenshot on Mac](https://snapapp.im/annotate-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): arrows, boxes, text and highlights ([video](https://youtu.be/y_yRPRCed1k))
 - [Where Mac screenshots go](https://snapapp.im/blog/where-do-screenshots-go-on-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): find, move and rename them
 - [ShareX for Mac](https://snapapp.im/sharex-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): what to use on a Mac instead
