@@ -19,6 +19,17 @@
 
 ![The SnapApp editor with an arrow, a box and a highlight on a snip](docs/snapapp-editor.jpg)
 
+## Install
+
+- **Homebrew (direct notarized build, auto-updates):**
+  ```bash
+  brew install --cask founden-bot/tap/snapapp
+  ```
+- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.28 ZIP](https://github.com/founden-bot/snapapp/releases/latest/download/snapapp-0.3.28-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
+- **Mac App Store:** [Download on the Mac App Store](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github)
+
+Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
+
 ## What it does
 
 1. Press **Command + Shift + 2** (or record your own shortcut) and drag across what you want.
