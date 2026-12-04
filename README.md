@@ -12,7 +12,8 @@
 <p align="center">
   <a href="https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github">Mac App Store</a> ·
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
-  <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a>
+  <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a> ·
+  <a href="https://snapapp.im/pricing#buy?utm_source=github&utm_medium=readme&utm_campaign=yearend26">SnapApp Pro (50% off through Dec 31)</a>
 </p>
 
 ![The SnapApp editor with an arrow, a box and a highlight on a snip](docs/snapapp-editor.jpg)
@@ -91,7 +92,7 @@ More: [every Mac screenshot app compared](https://snapapp.im/mac-screenshot-apps
 
 Capturing, arrows, shapes, the pen, text and highlights are free for everyone, with no time limit and no watermark.
 
-SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac) and numbered steps: [plans and prices](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=repo). People who used SnapApp before Pro existed keep every Pro tool free.
+SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac) and numbered steps: [plans and prices](https://snapapp.im/pricing#buy?utm_source=github&utm_medium=readme&utm_campaign=yearend26). Through December 31, 2026, the direct website edition is 50% off ($1.45/mo, $14.50 first year with a 14-day free trial, or $44.50 Lifetime once, auto-applied at checkout). People who used SnapApp before Pro existed keep every Pro tool free.
 
 ## Download
 
