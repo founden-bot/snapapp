@@ -23,7 +23,7 @@
 
 - **Homebrew (direct notarized build, auto-updates):**
   ```bash
-  brew install --cask founden-bot/tap/snapapp
+  brew tap founden-bot/tap && brew install --cask snapapp
   ```
 - **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.28 ZIP](https://github.com/founden-bot/snapapp/releases/latest/download/snapapp-0.3.28-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
 - **Mac App Store:** [Download on the Mac App Store](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github)
