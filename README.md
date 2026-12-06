@@ -88,7 +88,7 @@ Prices as each maker states them on its own site, checked November 26, 2026, in 
 
 | App | Price | Free to use |
 | --- | --- | --- |
-| SnapApp | Free; SnapApp Pro $2.90 a month or $29 a year (14-day free trial), or $89 once | Yes: capturing and marking up, at work too |
+| SnapApp | Free; SnapApp Pro $1.99 a month or $9.99 a year (14-day free trial), or $19.99 once | Yes: capturing and marking up, at work too |
 | CleanShot X | $35 once with a year of updates ($19 a year after, optional), or Pro at $10 per user a month, billed yearly | No |
 | Shottr | Free, or $12 once for a license, which commercial use needs | Yes, with reminders after 30 days |
 | Snagit | $39 per user a year | No |
