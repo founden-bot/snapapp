@@ -25,10 +25,25 @@
   ```bash
   brew tap founden-bot/tap && brew install --cask snapapp
   ```
-- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.28 ZIP](https://github.com/founden-bot/snapapp/releases/latest/download/snapapp-0.3.28-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
+- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.32 ZIP](https://github.com/founden-bot/snapapp/releases/download/v0.3.32/snapapp-0.3.32-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
 - **Mac App Store:** [Download on the Mac App Store](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github)
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
+
+## Free browser screenshot tools (no login, 100% local)
+
+Need to redact or mark up a screenshot right now without installing anything? All 9 tools run 100% locally in your browser with HTML5 Canvas and WebAssembly (zero server uploads, no watermarks):
+
+- [All 9 free browser screenshot tools](https://snapapp.im/tools?utm_source=github&utm_medium=readme&utm_campaign=tools)
+- [Instant Screenshot PII & API-Key Redactor](https://snapapp.im/tools/redact-screenshot?utm_source=github&utm_medium=readme&utm_campaign=tools): solid blackout, pixelate, or blur emails and API keys
+- [Mac Window Shadow & Gradient Beautifier](https://snapapp.im/tools/mac-window-beautifier?utm_source=github&utm_medium=readme&utm_campaign=tools): macOS traffic lights, studio drop shadows, and gradients
+- [Quick Bug-Report Arrow & Callout Annotator](https://snapapp.im/tools/bug-report-annotator?utm_source=github&utm_medium=readme&utm_campaign=tools): Formal and Doodle arrows, boxes, highlights, and blur
+- [Side-by-Side Before/After Screenshot Combiner](https://snapapp.im/tools/before-after-screenshot?utm_source=github&utm_medium=readme&utm_campaign=tools): clean PR diff and UI fix comparisons
+- [Screenshot Aspect-Ratio Cropper](https://snapapp.im/tools/screenshot-cropper?utm_source=github&utm_medium=readme&utm_campaign=tools): presets for X (16:9), Docs (4:3), Linear/GitHub (3:2), and Open Graph
+- [Local Browser Screenshot OCR](https://snapapp.im/tools/screenshot-ocr?utm_source=github&utm_medium=readme&utm_campaign=tools): copy text out of any screenshot locally in WebAssembly
+- [Browser, MacBook & Scroll Device Frame Maker](https://snapapp.im/tools/device-frame-mockup?utm_source=github&utm_medium=readme&utm_campaign=tools): wrap UI captures in clean macOS frames
+- [Numbered Steps & Tutorial Callouts Maker](https://snapapp.im/tools/numbered-steps-screenshot?utm_source=github&utm_medium=readme&utm_campaign=tools): stamp 1, 2, 3 pins with an optional legend footer
+- [Retina Screenshot Compressor (PNG / WebP / JPG)](https://snapapp.im/tools/screenshot-compressor?utm_source=github&utm_medium=readme&utm_campaign=tools): shrink 2x Mac screenshots to crisp 1x for GitHub and Linear
 
 ## What it does
 
