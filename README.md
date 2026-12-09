@@ -30,11 +30,21 @@
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
 
+## Team Lifetime Packs (no per-seat subscription)
+
+Equip your design agency, QA pod, developer-docs team, or support desk on Mac with one payment and zero cloud uploads:
+
+- **5-Seat Team Pack ($49 once, $9.80/Mac):** 5 single-use Lifetime Pro keys delivered immediately with a Stripe VAT/EIN invoice -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
+- **15-Seat Studio Pack ($119 once, $7.93/Mac):** 15 single-use Lifetime Pro keys with every future macOS update included -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
+- **Mac Screenshot Guides & Alternatives:** [22 Mac screenshot playbooks](https://snapapp.im/guides?utm_source=github&utm_medium=readme&utm_campaign=guides) (CleanShot X, Snagit, Shottr, Jira, Linear, Notion, Slack, GitHub, offline PII redaction) · [Machine-readable reference (/llms-full.txt)](https://snapapp.im/llms-full.txt) · [Live MCP Server (`/api/mcp`, Official MCP Registry `im.snapapp/mac-screenshots`)](https://snapapp.im/api/mcp)
+
 ## Free browser screenshot tools (no login, 100% local)
 
-Need to redact or mark up a screenshot right now without installing anything? All 9 tools run 100% locally in your browser with HTML5 Canvas and WebAssembly (zero server uploads, no watermarks):
+Need to redact or mark up a screenshot right now without installing anything? All 11 tools run 100% locally in your browser with HTML5 Canvas and WebAssembly (zero server uploads, no watermarks):
 
-- [All 9 free browser screenshot tools](https://snapapp.im/tools?utm_source=github&utm_medium=readme&utm_campaign=tools)
+- [All 11 free browser screenshot tools](https://snapapp.im/tools?utm_source=github&utm_medium=readme&utm_campaign=tools)
+- [3-Year Screenshot License Savings Calculator](https://snapapp.im/tools/screenshot-savings-calculator?utm_source=github&utm_medium=readme&utm_campaign=tools): compare 1-50 Macs vs CleanShot X, Snagit & Loom
+- [Retina 2x & Social Screenshot Resizer](https://snapapp.im/tools/screenshot-resizer?utm_source=github&utm_medium=readme&utm_campaign=tools): downscale 2x Mac Retina captures to 1x or frame for X, LinkedIn, Open Graph, and Product Hunt
 - [Instant Screenshot PII & API-Key Redactor](https://snapapp.im/tools/redact-screenshot?utm_source=github&utm_medium=readme&utm_campaign=tools): solid blackout, pixelate, or blur emails and API keys
 - [Mac Window Shadow & Gradient Beautifier](https://snapapp.im/tools/mac-window-beautifier?utm_source=github&utm_medium=readme&utm_campaign=tools): macOS traffic lights, studio drop shadows, and gradients
 - [Quick Bug-Report Arrow & Callout Annotator](https://snapapp.im/tools/bug-report-annotator?utm_source=github&utm_medium=readme&utm_campaign=tools): Formal and Doodle arrows, boxes, highlights, and blur
