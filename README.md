@@ -36,8 +36,8 @@ Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text 
 
 Equip your design agency, QA pod, developer-docs team, or support desk on Mac with one payment and zero cloud uploads:
 
-- **5-Seat Team Pack ($49 once, $9.80/Mac):** 5 single-use Lifetime Pro keys delivered immediately with a Stripe VAT/EIN invoice -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
-- **15-Seat Studio Pack ($119 once, $7.93/Mac):** 15 single-use Lifetime Pro keys with every future macOS update included -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
+- **5-Seat Team Lifetime ($149 once, $29.80/Mac):** 5 single-use Lifetime Pro keys delivered immediately with a Stripe VAT/EIN invoice -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
+- **Unlimited Agency Lifetime ($299 once, unlimited Macs):** site-wide master key covering every Mac at your studio or engineering org with every future macOS update included -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
 - **Mac Screenshot Guides & Alternatives:** [22 Mac screenshot playbooks](https://snapapp.im/guides?utm_source=github&utm_medium=readme&utm_campaign=guides) (CleanShot X, Snagit, Shottr, Jira, Linear, Notion, Slack, GitHub, offline PII redaction) · [Machine-readable reference (/llms-full.txt)](https://snapapp.im/llms-full.txt) · [Live MCP Server (`/api/mcp`, Official MCP Registry `im.snapapp/mac-screenshots`)](https://snapapp.im/api/mcp)
 
 ## Free browser screenshot tools (no login, 100% local)
