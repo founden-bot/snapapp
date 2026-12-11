@@ -14,6 +14,8 @@
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
   <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a> ·
   <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy">SnapApp Pro (50% off through Dec 31)</a> ·
+  <a href="https://appsumo.com/pl/11ryMr3oyVN/">AppSumo Pro Lifetime ($9)</a> ·
+  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo">Teams (5 Macs $149 once)</a> ·
   <a href="https://snapapp.itch.io/snapapp-pro-mac">Pro Lifetime on itch.io ($9.99)</a>
 </p>
 
@@ -123,13 +125,15 @@ Prices as each maker states them on its own site, checked November 26, 2026, in 
 
 SnapApp keeps to capturing an area, marking it up and hiding or numbering what matters, and never uploads a snip. It has no scrolling capture, screen recording or share links: CleanShot X and Snagit record the screen and share links, and Shottr and both of them take scrolling captures.
 
-More: [every Mac screenshot app compared](https://snapapp.im/mac-screenshot-apps-compared?utm_source=github&utm_medium=readme&utm_campaign=repo) · [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Shottr alternative](https://snapapp.im/shottr-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Snagit alternative for Mac](https://snapapp.im/snagit-alternative-mac?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Monosnap alternative](https://snapapp.im/monosnap-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo)
+More: [every Mac screenshot app compared](https://snapapp.im/mac-screenshot-apps-compared?utm_source=github&utm_medium=readme&utm_campaign=repo) · [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Shottr alternative](https://snapapp.im/shottr-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Snagit alternative for Mac](https://snapapp.im/snagit-alternative-mac?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Monosnap alternative](https://snapapp.im/monosnap-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Loom screenshot alternative](https://snapapp.im/loom-screenshot-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [One-time purchase Mac screenshot apps](https://snapapp.im/one-time-purchase-screenshot-app-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)
 
 ## Free and Pro
 
 Capturing, arrows, shapes, the pen, text and highlights are free for everyone, with no time limit and no watermark.
 
 SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac) and numbered steps: [plans and prices](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy). Through December 31, 2026, the direct website edition is 50% off ($1 a month for the first year, $5 for the first year of yearly with a 14-day free trial, or $10 for Lifetime once, applied at checkout). People who used SnapApp before Pro existed keep every Pro tool free.
+
+For support, QA, documentation, and design teams on Mac: [Team Lifetime licences](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo) are $149 once for 5 Macs or $299 once for unlimited Macs (with instant Stripe VAT/EIN invoice, zero per-seat renewals). SnapApp Pro Lifetime is also live on [AppSumo for $9](https://appsumo.com/pl/11ryMr3oyVN/).
 
 ## Download
 
