@@ -27,7 +27,7 @@
   ```bash
   brew tap founden-bot/tap && brew install --cask snapapp
   ```
-- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.32 ZIP](https://github.com/founden-bot/snapapp/releases/download/v0.3.32/snapapp-0.3.32-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
+- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.35 ZIP](https://github.com/founden-bot/snapapp/releases/download/v0.3.35/snapapp-0.3.35-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
 - **Mac App Store:** [Download on the Mac App Store](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github)
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
