@@ -1,0 +1,13 @@
+{
+  "name": "SnapApp Capture",
+  "identifier": "im.snapapp.popclip.capture",
+  "description": "Freeze your Mac screen and capture an area in SnapApp for instant arrows, redaction, numbered steps, and offline OCR.",
+  "icon": "symbol:viewfinder",
+  "popclipVersion": 4151,
+  "actions": [
+    {
+      "title": "Snip with SnapApp",
+      "url": "snapapp://capture"
+    }
+  ]
+}

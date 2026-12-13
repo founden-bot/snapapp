@@ -1,0 +1,125 @@
+#!/usr/bin/env bash
+# snapapp-cli: Lightweight macOS CLI for SnapApp (https://snapapp.im/)
+# License: MIT
+set -euo pipefail
+
+VERSION="1.0.0"
+
+find_snapapp() {
+  local query="kMDItemCFBundleIdentifier == 'im.snapapp.mac' || kMDItemCFBundleIdentifier == 'co.founden.nativesnippingtool' || kMDItemCFBundleIdentifier == 'im.snapapp.mac-setapp'"
+  local found
+  found=$(mdfind "$query" 2>/dev/null | grep -E '\.app$' | awk '{ print (index($0, "/Applications/") == 1 ? 0 : 1) "\t" $0 }' | sort | cut -f2- | head -n 1 || true)
+  if [ -n "$found" ]; then
+    printf '%s\n' "$found"
+    return 0
+  fi
+  if [ -d "/Applications/SnapApp.app" ]; then
+    printf '%s\n' "/Applications/SnapApp.app"
+    return 0
+  fi
+  return 1
+}
+
+require_snapapp() {
+  local app
+  if ! app=$(find_snapapp); then
+    echo "SnapApp is not installed. Install via Homebrew:" >&2
+    echo "  brew tap founden-bot/tap && brew install --cask snapapp" >&2
+    echo "Or download the notarized DMG at https://snapapp.im/download" >&2
+    exit 1
+  fi
+  printf '%s\n' "$app"
+}
+
+usage() {
+  cat <<'HELP'
+snapapp-cli 1.0.0 - Native macOS CLI for SnapApp (https://snapapp.im/)
+
+Usage:
+  snapapp-cli capture          Freeze the screen and drag to capture an area
+  snapapp-cli clipboard        Open the current clipboard image in SnapApp
+  snapapp-cli latest           Open the latest macOS screenshot in SnapApp
+  snapapp-cli open [file...]   Open one or more image files (or the Open panel)
+  snapapp-cli settings         Open SnapApp Settings
+  snapapp-cli doctor           Verify SnapApp installation and architecture
+  snapapp-cli version          Print CLI version
+
+Install SnapApp via Homebrew:
+  brew tap founden-bot/tap && brew install --cask snapapp
+HELP
+}
+
+cmd="${1:-help}"
+shift || true
+
+case "$cmd" in
+  capture|snip)
+    app=$(require_snapapp)
+    open -g -a "$app" "snapapp://capture"
+    ;;
+  clipboard|clip)
+    app=$(require_snapapp)
+    file="${TMPDIR:-/tmp}/SnapApp Clipboard $(date +%Y-%m-%d\ at\ %H.%M.%S).png"
+    if ! osascript \
+      -e 'on run argv' \
+      -e 'set png to (the clipboard as «class PNGf»)' \
+      -e 'set f to open for access (POSIX file (item 1 of argv)) with write permission' \
+      -e 'set eof f to 0' \
+      -e 'write png to f' \
+      -e 'close access f' \
+      -e 'end run' "$file" >/dev/null 2>&1; then
+      echo "Clipboard does not contain a PNG image." >&2
+      exit 1
+    fi
+    open -a "$app" "$file"
+    ;;
+  latest)
+    app=$(require_snapapp)
+    dir=$(defaults read com.apple.screencapture location 2>/dev/null || true)
+    dir="${dir/#\~/$HOME}"
+    [ -d "$dir" ] || dir="$HOME/Desktop"
+    newest=""
+    newest_time=0
+    while IFS= read -r f; do
+      [ "$(dirname "$f")" = "${dir%/}" ] || continue
+      t=$(stat -f %m "$f" 2>/dev/null) || continue
+      if [ "$t" -gt "$newest_time" ]; then
+        newest_time=$t
+        newest=$f
+      fi
+    done < <(mdfind -onlyin "$dir" "kMDItemIsScreenCapture == 1" 2>/dev/null)
+    if [ -z "$newest" ]; then
+      echo "No macOS screenshot found in ${dir/#$HOME/~}" >&2
+      exit 1
+    fi
+    open -a "$app" "$newest"
+    ;;
+  open)
+    app=$(require_snapapp)
+    if [ "$#" -eq 0 ]; then
+      open -g -a "$app" "snapapp://open"
+    else
+      open -a "$app" "$@"
+    fi
+    ;;
+  settings)
+    app=$(require_snapapp)
+    open -g -a "$app" "snapapp://settings"
+    ;;
+  doctor|status)
+    if app=$(find_snapapp); then
+      echo "Installed: $app"
+      defaults read "$app/Contents/Info.plist" CFBundleShortVersionString 2>/dev/null | sed 's/^/Version:   /' || true
+      lipo -archs "$app/Contents/MacOS/SnapApp" 2>/dev/null | sed 's/^/Archs:     /' || true
+    else
+      echo "Installed: no (run: brew tap founden-bot/tap && brew install --cask snapapp)"
+      exit 1
+    fi
+    ;;
+  version|-v|--version)
+    echo "snapapp-cli $VERSION"
+    ;;
+  help|-h|--help|*)
+    usage
+    ;;
+esac

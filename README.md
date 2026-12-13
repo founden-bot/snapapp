@@ -162,3 +162,17 @@ SnapApp is made by O-mega Enterprise, Inc.
 - **PII Redaction & Offline OCR Security Audit:** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/pii-redaction-ocr-audit.html
 - **Mac Team Licensing TCO Guide ($149 5-Mac / $299 Unlimited Agency):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-team-licensing-tco.html
 - **Permanent Zenodo DOIs:** https://zenodo.org/records/25141628 | https://zenodo.org/records/25141630 | https://zenodo.org/records/25141634
+
+## Developer CLI & macOS Automation Integrations
+
+SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snapapp://open`, `snapapp://settings`) and ships MIT-licensed developer integrations in this repository:
+
+- **Homebrew Cask**: `brew tap founden-bot/tap && brew install --cask snapapp`
+- **Homebrew CLI (`snapapp-cli`)**: `brew install founden-bot/tap/snapapp-cli` (source in [`cli/snapapp-cli`](cli/snapapp-cli): `capture`, `clipboard`, `latest`, `open`, `settings`, `doctor`)
+- **Raycast Script Commands**: 4 zero-dependency scripts in [`integrations/raycast-script-commands/`](integrations/raycast-script-commands/)
+- **PopClip Extension**: [`integrations/popclip/SnapApp.popclipext/`](integrations/popclip/SnapApp.popclipext/)
+- **Hammerspoon Spoon**: [`integrations/hammerspoon/SnapApp.spoon/`](integrations/hammerspoon/SnapApp.spoon/)
+- **Keyboard Maestro Macros**: [`integrations/keyboard-maestro/SnapApp.kmmacros`](integrations/keyboard-maestro/SnapApp.kmmacros)
+- **Alfred 5 Workflow**: [founden-bot/snapapp-alfred](https://github.com/founden-bot/snapapp-alfred)
+- **MDM & Brewfile Fleet Kit**: [`integrations/mdm/`](integrations/mdm/) and [Homebrew/MDM deployment guide](https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app)
+- **Verified Mac Screenshot Switcher Matrix (27 tools)**: [snapapp.im/mac-screenshot-apps-compared](https://snapapp.im/mac-screenshot-apps-compared)

@@ -1,0 +1,4 @@
+# Curated one-time / open-source Mac developer Brewfile (zero recurring screenshot SaaS)
+tap "founden-bot/tap"
+cask "snapapp"
+brew "founden-bot/tap/snapapp-cli"
