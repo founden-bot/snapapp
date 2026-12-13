@@ -153,3 +153,12 @@ Capturing, marking up and text recognition happen on your Mac. Snips are never u
 This repository holds SnapApp's releases, checksums and release notes. SnapApp's source code is not published here. Questions and bug reports: [snapapp.im/support](https://snapapp.im/support?utm_source=github&utm_medium=readme&utm_campaign=repo), or open an issue.
 
 SnapApp is made by O-mega Enterprise, Inc.
+
+## 2027 Open Mac Screenshot Benchmarks (CC-BY-4.0)
+
+- **Full 10-App Comparison Matrix & 6 House-Styled PDFs:** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/
+- **CleanShot X vs SnapApp (2027):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/cleanshot-x-vs-snapapp.html
+- **Snagit Mac vs SnapApp (2027):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/snagit-vs-snapapp.html
+- **PII Redaction & Offline OCR Security Audit:** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/pii-redaction-ocr-audit.html
+- **Mac Team Licensing TCO Guide ($149 5-Mac / $299 Unlimited Agency):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-team-licensing-tco.html
+- **Permanent Zenodo DOIs:** https://zenodo.org/records/25141628 | https://zenodo.org/records/25141630 | https://zenodo.org/records/25141634
