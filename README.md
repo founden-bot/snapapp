@@ -27,10 +27,29 @@
   ```bash
   brew tap founden-bot/tap && brew install --cask snapapp
   ```
-- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.38 ZIP](https://github.com/founden-bot/snapapp/releases/download/v0.3.38/snapapp-0.3.38-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
+- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.40 DMG](https://snapapp.im/downloads/SnapApp-0.3.40.dmg) · [ZIP](https://snapapp.im/downloads/snapapp-0.3.40-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
 - **Mac App Store:** [Download on the Mac App Store](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github)
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
+
+## New MacBook Setup (Windows Snipping Tool Switchers, 2026-2027)
+
+Just switched from Windows to a Mac? Built-in `Shift + Command + 5` handles basic captures, but leaves out six everyday workflows Windows 11 Snipping Tool users expect. SnapApp fills all six natively in a ~4.2 MB macOS 14+ app with zero cloud uploads:
+
+| Workflow | Windows 11 Snipping Tool | Built-In macOS (`Shift+Cmd+5` / Markup) | SnapApp (v0.3.40) |
+| --- | --- | --- | --- |
+| Freeze open menus & hover states | Delay timer only | Closes menus on `Shift+Cmd+4` | **Yes (Free)**: instant freeze on `Cmd+Shift+2` |
+| Instant editor window on release | Yes | Fading 5s corner thumbnail | **Yes (Free)**: opens editor immediately |
+| Blur or pixelate names & emails | No | **No** (no blur in Markup) | **Yes (Pro)**: local Gaussian blur & pixelate |
+| Solid-black PII redaction | Quick Redact | **No** (manual shapes only) | **Yes (Pro)**: destructive local blackout |
+| Copy text (OCR) in snip window | Text Actions | Must save & open in Preview | **Yes (Pro)**: 1-click offline Apple Vision OCR |
+| Auto-numbered 1-2-3 steps | No | **No** | **Yes (Pro)**: click-to-place step badges |
+| Auto-archive off the Desktop | `Pictures\Screenshots` | Dumps timestamp PNGs on Desktop | **Yes (Free)**: auto-named in `Pictures/SnapApp` |
+| Pricing (all updates included) | Built into Windows | Built into macOS | **Free core** · Pro Lifetime **$9.99 once** w/ `SNAPAPPYE26` through Dec 31 (reg. $19.99) |
+
+- **Interactive Windows-to-Mac shortcut translator & 5-minute setup checklist:** [snapapp.im/new-mac-setup-from-windows](https://snapapp.im/new-mac-setup-from-windows?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
+- **Full 12-feature Windows 11 Snipping Tool vs macOS Shift+Command+5 matrix:** [snapapp.im/windows-snipping-tool-vs-mac-screenshot](https://snapapp.im/windows-snipping-tool-vs-mac-screenshot?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
+- **Honest scope:** SnapApp focuses strictly on fast local static screenshots and markup. Use macOS `Shift + Command + 5` for quick screen video, CleanShot X for cloud video links, or Shottr for long scrolling captures.
 
 ## Team Lifetime Packs (no per-seat subscription)
 
