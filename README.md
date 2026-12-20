@@ -27,10 +27,20 @@
   ```bash
   brew tap founden-bot/tap && brew install --cask snapapp
   ```
-- **Direct download (Apple silicon & Intel, macOS 14+):** [Download SnapApp v0.3.40 DMG](https://snapapp.im/downloads/SnapApp-0.3.40.dmg) · [ZIP](https://snapapp.im/downloads/snapapp-0.3.40-mac.zip) (or from [snapapp.im/download](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=repo))
+- [Download SnapApp for Mac](https://snapapp.im/download?utm_source=github&utm_medium=readme&utm_campaign=mac-screenshot&utm_content=raycast) (DMG or ZIP for Apple silicon and Intel, macOS 14 or later).
 - **Mac App Store:** [Download on the Mac App Store](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github)
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
+
+## Annotate a Mac screenshot with Raycast
+
+Install SnapApp and the [SnapApp extension for Raycast](https://www.raycast.com/snapapp/snapapp). To show someone where to click in a bug report or chat, follow these steps.
+
+1. Press **Control + Shift + Command + 4** and drag over the part you want to share. macOS puts the screenshot on your clipboard.
+2. Run **Annotate Clipboard Image** in Raycast. Draw an arrow or box in SnapApp.
+3. Press **Command + C**, then paste the marked screenshot into your message.
+
+Already saved a screenshot? Run **Annotate Latest Screenshot**. You can also start a new snip with **Capture Area** or select files in Finder and run **Open Selected Images in SnapApp**.
 
 ## New MacBook Setup (Windows Snipping Tool Switchers, 2026-2027)
 
@@ -188,6 +198,7 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 
 - **Homebrew Cask**: `brew tap founden-bot/tap && brew install --cask snapapp`
 - **Homebrew CLI (`snapapp-cli`)**: `brew install founden-bot/tap/snapapp-cli` (source in [`cli/snapapp-cli`](cli/snapapp-cli): `capture`, `clipboard`, `latest`, `open`, `settings`, `doctor`)
+- [**Raycast extension**](https://www.raycast.com/snapapp/snapapp) for capture, clipboard images, saved screenshots and Finder selections.
 - **Raycast Script Commands**: 4 zero-dependency scripts in [`integrations/raycast-script-commands/`](integrations/raycast-script-commands/)
 - **PopClip Extension**: [`integrations/popclip/SnapApp.popclipext/`](integrations/popclip/SnapApp.popclipext/)
 - **Hammerspoon Spoon**: [`integrations/hammerspoon/SnapApp.spoon/`](integrations/hammerspoon/SnapApp.spoon/)
