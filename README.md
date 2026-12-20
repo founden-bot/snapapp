@@ -162,6 +162,8 @@ Capturing, arrows, shapes, the pen, text and highlights are free for everyone, w
 
 SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac) and numbered steps: [plans and prices](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy). Through December 31, 2026, the direct website edition is 50% off ($1 a month for the first year, $5 for the first year of yearly with a 14-day free trial, or $10 for Lifetime once, applied at checkout). People who used SnapApp before Pro existed keep every Pro tool free.
 
+From version 0.3.41, SnapApp reads each snip on your Mac and, when it finds an email address, a phone number or a card number, offers **Redact** to cover exactly those words in solid black with one click, before the snip is shared. Nothing is uploaded.
+
 For support, QA, documentation, and design teams on Mac: [Team Lifetime licences](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo) are $149 once for 5 Macs or $299 once for unlimited Macs (with instant Stripe VAT/EIN invoice, zero per-seat renewals). SnapApp Pro Lifetime is also live on [AppSumo for $9](https://appsumo.com/pl/11ryMr3oyVN/).
 
 ## Download
