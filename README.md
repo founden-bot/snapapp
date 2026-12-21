@@ -46,7 +46,7 @@ Already saved a screenshot? Run **Annotate Latest Screenshot**. You can also sta
 
 Just switched from Windows to a Mac? Built-in `Shift + Command + 5` handles basic captures, but leaves out six everyday workflows Windows 11 Snipping Tool users expect. SnapApp fills all six natively in a ~4.2 MB macOS 14+ app with zero cloud uploads:
 
-| Workflow | Windows 11 Snipping Tool | Built-In macOS (`Shift+Cmd+5` / Markup) | SnapApp (v0.3.40) |
+| Workflow | Windows 11 Snipping Tool | Built-In macOS (`Shift+Cmd+5` / Markup) | SnapApp (v0.3.41) |
 | --- | --- | --- | --- |
 | Freeze open menus & hover states | Delay timer only | Closes menus on `Shift+Cmd+4` | **Yes (Free)**: instant freeze on `Cmd+Shift+2` |
 | Instant editor window on release | Yes | Fading 5s corner thumbnail | **Yes (Free)**: opens editor immediately |
