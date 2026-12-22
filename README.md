@@ -93,6 +93,17 @@ Need to redact or mark up a screenshot right now without installing anything? Al
 
 Every snip is also saved as a full-resolution PNG in `Pictures/SnapApp`, named after the app you captured. SnapApp lives in the menu bar and needs no account.
 
+## Step-by-step guides
+
+Several snips become one finished how-to, made on your Mac and uploaded nowhere:
+
+1. Choose **New Guide** (Command + Shift + N) and snip each step in the order you do it.
+2. Write a line of text with each step. SnapApp suggests one from what your arrow or box points at.
+3. Cover the email addresses, phone numbers and card numbers it finds in one click.
+4. Save one PDF, Word document or picture, or copy the guide straight into an email.
+
+Up to 3 steps are free; SnapApp Pro makes guides of any length. [How it works, with a sample PDF](https://snapapp.im/step-by-step-guide-maker-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)
+
 ## Coming from Windows
 
 | On Windows | On a Mac, built in | In SnapApp |
@@ -112,6 +123,7 @@ More shortcuts: [every built-in Mac screenshot shortcut](https://snapapp.im/mac-
 - [Copy text from a screenshot on Mac](https://snapapp.im/copy-text-from-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): Live Text in Preview, or straight from the snip ([video](https://youtu.be/N4vSCPe2sw4))
 - [Crop a screenshot on Mac](https://snapapp.im/crop-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): in Markup or Preview, or capture only the area
 - [Screenshot an open menu or hover state on Mac](https://snapapp.im/screenshot-menu-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): menus, tooltips and hover states
+- [Step-by-step guide maker for Mac](https://snapapp.im/step-by-step-guide-maker-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): several screenshots, one numbered how-to
 - [Numbered steps on a Mac screenshot](https://snapapp.im/numbered-steps-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): for how-tos and bug reports ([video](https://youtu.be/QXw69ZF8HfU))
 - [Blur a screenshot on Mac](https://snapapp.im/blur-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): hide names, numbers and faces, and when to redact instead ([video](https://youtu.be/HpmjcuDyfXg))
 - [Redact a screenshot on Mac](https://snapapp.im/redact-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): black out what must not be read, and why a blur is not always enough
