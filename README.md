@@ -14,7 +14,6 @@
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
   <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a> ·
   <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy">SnapApp Pro (50% off through Dec 31)</a> ·
-  <a href="https://appsumo.com/pl/11ryMr3oyVN/">AppSumo Pro Lifetime ($9)</a> ·
   <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo">Teams (5 Macs $149 once)</a> ·
   <a href="https://snapapp.itch.io/snapapp-pro-mac">Pro Lifetime on itch.io ($9.99)</a>
 </p>
@@ -164,7 +163,7 @@ SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text 
 
 From version 0.3.41, SnapApp reads each snip on your Mac and, when it finds an email address, a phone number or a card number, offers **Redact** to cover exactly those words in solid black with one click, before the snip is shared. Nothing is uploaded.
 
-For support, QA, documentation, and design teams on Mac: [Team Lifetime licences](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo) are $149 once for 5 Macs or $299 once for unlimited Macs (with instant Stripe VAT/EIN invoice, zero per-seat renewals). SnapApp Pro Lifetime is also live on [AppSumo for $9](https://appsumo.com/pl/11ryMr3oyVN/).
+For support, QA, documentation, and design teams on Mac: [Team Lifetime licences](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo) are $149 once for 5 Macs or $299 once for unlimited Macs (with instant Stripe VAT/EIN invoice, zero per-seat renewals). SnapApp Pro Lifetime is also on [itch.io for $9.99](https://snapapp.itch.io/snapapp-pro-mac).
 
 ## Download
 
