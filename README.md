@@ -233,3 +233,4 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 - **Alfred 5 Workflow**: [founden-bot/snapapp-alfred](https://github.com/founden-bot/snapapp-alfred)
 - **MDM & Brewfile Fleet Kit**: [`integrations/mdm/`](integrations/mdm/) and [Homebrew/MDM deployment guide](https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app)
 - **Verified Mac Screenshot Switcher Matrix (27 tools)**: [snapapp.im/mac-screenshot-apps-compared](https://snapapp.im/mac-screenshot-apps-compared)
+- **SnapApp Steps Recorder for Windows (offline `psr.exe` alternative)**: [snapapp.im/steps-recorder-windows](https://snapapp.im/steps-recorder-windows) · [founden-bot/snapapp-steps-recorder](https://github.com/founden-bot/snapapp-steps-recorder)
