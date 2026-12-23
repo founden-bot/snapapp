@@ -43,22 +43,23 @@ Already saved a screenshot? Run **Annotate Latest Screenshot**. You can also sta
 
 ## New MacBook Setup (Windows Snipping Tool Switchers, 2026-2027)
 
-Just switched from Windows to a Mac? Built-in `Shift + Command + 5` handles basic captures, but leaves out six everyday workflows Windows 11 Snipping Tool users expect. SnapApp fills all six natively in a ~4.2 MB macOS 14+ app with zero cloud uploads:
+Just switched from Windows to a Mac? Built-in `Shift + Command + 5` handles basic captures, but leaves out everyday workflows Windows 11 Snipping Tool users expect. SnapApp does all of them natively in a small macOS 14+ app (5.7 MB) with zero cloud uploads:
 
-| Workflow | Windows 11 Snipping Tool | Built-In macOS (`Shift+Cmd+5` / Markup) | SnapApp (v0.3.41) |
+| Workflow | Windows 11 Snipping Tool | Built-In macOS (`Shift+Cmd+5` / Markup) | SnapApp (v0.3.45) |
 | --- | --- | --- | --- |
 | Freeze open menus & hover states | Delay timer only | Closes menus on `Shift+Cmd+4` | **Yes (Free)**: instant freeze on `Cmd+Shift+2` |
 | Instant editor window on release | Yes | Fading 5s corner thumbnail | **Yes (Free)**: opens editor immediately |
 | Blur or pixelate names & emails | No | **No** (no blur in Markup) | **Yes (Pro)**: local Gaussian blur & pixelate |
 | Solid-black PII redaction | Quick Redact | **No** (manual shapes only) | **Yes (Pro)**: destructive local blackout |
 | Copy text (OCR) in snip window | Text Actions | Must save & open in Preview | **Yes (Pro)**: 1-click offline Apple Vision OCR |
+| Scrolling screenshot of a long page or chat | No | **No** | **Yes**: free up to 3 screens long, any length with Pro |
 | Auto-numbered 1-2-3 steps | No | **No** | **Yes (Pro)**: click-to-place step badges |
 | Auto-archive off the Desktop | `Pictures\Screenshots` | Dumps timestamp PNGs on Desktop | **Yes (Free)**: auto-named in `Pictures/SnapApp` |
 | Pricing (all updates included) | Built into Windows | Built into macOS | **Free core** · Pro Lifetime **$9.99 once** w/ `SNAPAPPYE26` through Dec 31 (reg. $19.99) |
 
 - **Interactive Windows-to-Mac shortcut translator & 5-minute setup checklist:** [snapapp.im/new-mac-setup-from-windows](https://snapapp.im/new-mac-setup-from-windows?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
 - **Full 12-feature Windows 11 Snipping Tool vs macOS Shift+Command+5 matrix:** [snapapp.im/windows-snipping-tool-vs-mac-screenshot](https://snapapp.im/windows-snipping-tool-vs-mac-screenshot?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
-- **Honest scope:** SnapApp focuses strictly on fast local static screenshots and markup. Use macOS `Shift + Command + 5` for quick screen video, CleanShot X for cloud video links, or Shottr for long scrolling captures.
+- **Honest scope:** SnapApp takes and marks up still pictures on your Mac, long scrolling ones included. Use macOS `Shift + Command + 5` for quick screen video, or CleanShot X for cloud video links.
 
 ## Team Lifetime Packs (no per-seat subscription)
 
@@ -93,6 +94,18 @@ Need to redact or mark up a screenshot right now without installing anything? Al
 
 Every snip is also saved as a full-resolution PNG in `Pictures/SnapApp`, named after the app you captured. SnapApp lives in the menu bar and needs no account.
 
+## Scrolling screenshots
+
+One tall picture of a page, chat or list that is longer than your screen, in any app (new in 0.3.45: the direct download and Homebrew have it now, the App Store version follows):
+
+1. Press **S** while you snip, or choose **Scrolling Screenshot** in the menu bar (Option + Command + N).
+2. Drag over the part that scrolls, then scroll through it yourself, up or down.
+3. Press **Done**. A header that stays in place is in the picture once, and the scroll bar stays out of it.
+
+![A long page captured as one tall picture, open in the SnapApp editor](docs/snapapp-scrolling-screenshot.webp)
+
+Pictures up to 3 screens long are free; SnapApp Pro makes them any length. The frames are joined on your Mac and uploaded nowhere, and it needs no Accessibility permission. [How it works, with a sample](https://snapapp.im/scrolling-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)
+
 ## Step-by-step guides
 
 Several snips become one finished how-to, made on your Mac and uploaded nowhere:
@@ -123,6 +136,7 @@ More shortcuts: [every built-in Mac screenshot shortcut](https://snapapp.im/mac-
 - [Copy text from a screenshot on Mac](https://snapapp.im/copy-text-from-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): Live Text in Preview, or straight from the snip ([video](https://youtu.be/N4vSCPe2sw4))
 - [Crop a screenshot on Mac](https://snapapp.im/crop-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): in Markup or Preview, or capture only the area
 - [Screenshot an open menu or hover state on Mac](https://snapapp.im/screenshot-menu-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): menus, tooltips and hover states
+- [Scrolling screenshot on a Mac](https://snapapp.im/scrolling-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): a whole page, chat or list in one picture, and what macOS can do by itself
 - [Step-by-step guide maker for Mac](https://snapapp.im/step-by-step-guide-maker-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): several screenshots, one numbered how-to
 - [Numbered steps on a Mac screenshot](https://snapapp.im/numbered-steps-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): for how-tos and bug reports ([video](https://youtu.be/QXw69ZF8HfU))
 - [Blur a screenshot on Mac](https://snapapp.im/blur-screenshot-mac?utm_source=github&utm_medium=readme&utm_campaign=repo): hide names, numbers and faces, and when to redact instead ([video](https://youtu.be/HpmjcuDyfXg))
@@ -163,7 +177,7 @@ Prices as each maker states them on its own site, checked November 26, 2026, in 
 | Xnapper | $29.99 once for one Mac | Yes, with a watermark |
 | Snipaste | Free for personal use; Pro $8.99 for one device | For personal use |
 
-SnapApp keeps to capturing an area, marking it up and hiding or numbering what matters, and never uploads a snip. It has no scrolling capture, screen recording or share links: CleanShot X and Snagit record the screen and share links, and Shottr and both of them take scrolling captures.
+SnapApp keeps to capturing an area or a long scrolling page, marking it up and hiding or numbering what matters, and never uploads a snip. It has no screen video or share links: CleanShot X and Snagit have both. CleanShot X, Shottr and Snagit take scrolling captures too.
 
 More: [every Mac screenshot app compared](https://snapapp.im/mac-screenshot-apps-compared?utm_source=github&utm_medium=readme&utm_campaign=repo) · [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Shottr alternative](https://snapapp.im/shottr-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Snagit alternative for Mac](https://snapapp.im/snagit-alternative-mac?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Monosnap alternative](https://snapapp.im/monosnap-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [Loom screenshot alternative](https://snapapp.im/loom-screenshot-alternative?utm_source=github&utm_medium=readme&utm_campaign=repo) · [One-time purchase Mac screenshot apps](https://snapapp.im/one-time-purchase-screenshot-app-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)
 
@@ -171,7 +185,7 @@ More: [every Mac screenshot app compared](https://snapapp.im/mac-screenshot-apps
 
 Capturing, arrows, shapes, the pen, text and highlights are free for everyone, with no time limit and no watermark.
 
-SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac) and numbered steps: [plans and prices](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy). Through December 31, 2026, the direct website edition is 50% off ($1 a month for the first year, $5 for the first year of yearly with a 14-day free trial, or $10 for Lifetime once, applied at checkout). People who used SnapApp before Pro existed keep every Pro tool free.
+SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac), numbered steps, and scrolling screenshots and guides of any length: [plans and prices](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy). Through December 31, 2026, the direct website edition is 50% off ($1 a month for the first year, $5 for the first year of yearly with a 14-day free trial, or $10 for Lifetime once, applied at checkout). People who used SnapApp before Pro existed keep every Pro tool free.
 
 From version 0.3.41, SnapApp reads each snip on your Mac and, when it finds an email address, a phone number or a card number, offers **Redact** to cover exactly those words in solid black with one click, before the snip is shared. Nothing is uploaded.
 
