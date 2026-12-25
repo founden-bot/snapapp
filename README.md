@@ -263,3 +263,5 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 
 - **16:9 & 4:3 Sales Deck & Course Screenshot Studio (free, zero uploads):** [snapapp.im/sales-deck-screenshots](https://snapapp.im/sales-deck-screenshots) (frame walkthrough slides, 1-click customer-data redaction, numbered 1-2-3 steps, January 2027 Snagit Renewal Calculator & 1-page PDF brief).
 - **January 2027 Snagit Replacement Guide (Mac):** [docs/snagit-2027-renewal-mac-guide.md](docs/snagit-2027-renewal-mac-guide.md) and [snapapp.im/snagit-alternative-mac](https://snapapp.im/snagit-alternative-mac) (5-Seat Team $149 once / Unlimited Org $299 once vs $48/seat/yr Snagit Business).
+
+- **January 2027 CleanShot X & Snagit Renewal Audit (Indie Devs, Tech Writers & QA):** [Interactive 3-year seat calculator & hybrid video-split PDF](https://snapapp.im/mac-screenshot-renewal-audit) | [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative) | [Snagit alternative](https://snapapp.im/snagit-alternative-mac)
