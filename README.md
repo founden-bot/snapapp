@@ -31,6 +31,15 @@
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
 
+## Compliance, HR, Legal, Finance, Healthcare & Support Teams (Zero Cloud Uploads)
+
+Preparing January 2027 SOC 2, ISO 27001, HIPAA, GDPR, or financial-close audits, client tickets, or internal SOPs where sensitive screenshots cannot touch cloud tools?
+
+- **Regulated-Teams Local Redaction Hub:** [snapapp.im/compliance-screenshots](https://snapapp.im/compliance-screenshots?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (department playbooks, zero-upload browser redactor, and local vs cloud comparison)
+- **IT Security Architecture & 1-Click Vendor Review PDF:** [snapapp.im/security](https://snapapp.im/security?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (exact firewall allowlist, Apple notarization, zero-keylogger Steps Recorder proof, and InfoSec Q&A)
+- **Open-Source CLI Audit Scanner:** [founden-bot/redaction-leak-check](https://github.com/founden-bot/redaction-leak-check) + [browser inspector](https://snapapp.im/tools/redaction-leak-check?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (catches PDF black boxes over live text, Acropalypse trailing bytes, and EXIF/tEXt metadata locally)
+- **One-Time Team Licensing (Zero 2027 Renewals):** 5-Seat Team **$149 once** or Unlimited Org **$299 once** with instant Stripe VAT/EIN tax invoice at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027)
+
 ## PR & Bug-Report Screenshots (Irreversible Redaction for GitHub, Linear & Jira)
 
 Ordinary blur and pixelation can often be read back programmatically (in our public test, 89 of 90 pixelated 16-digit numbers were recovered). SnapApp keeps engineering and QA screenshots strictly local on your Mac with zero cloud uploads:
