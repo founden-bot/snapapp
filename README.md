@@ -258,3 +258,8 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 - **MDM & Brewfile Fleet Kit**: [`integrations/mdm/`](integrations/mdm/) and [Homebrew/MDM deployment guide](https://snapapp.im/guides/homebrew-mdm-deploy-mac-screenshot-app)
 - **Verified Mac Screenshot Switcher Matrix (27 tools)**: [snapapp.im/mac-screenshot-apps-compared](https://snapapp.im/mac-screenshot-apps-compared)
 - **SnapApp Steps Recorder for Windows (offline `psr.exe` alternative)**: [snapapp.im/steps-recorder-windows](https://snapapp.im/steps-recorder-windows) · [founden-bot/snapapp-steps-recorder](https://github.com/founden-bot/snapapp-steps-recorder)
+
+## Sales Decks, RFP Visuals, QBR Callouts & Course Tutorials (2027 Snagit Alternative)
+
+- **16:9 & 4:3 Sales Deck & Course Screenshot Studio (free, zero uploads):** [snapapp.im/sales-deck-screenshots](https://snapapp.im/sales-deck-screenshots) (frame walkthrough slides, 1-click customer-data redaction, numbered 1-2-3 steps, January 2027 Snagit Renewal Calculator & 1-page PDF brief).
+- **January 2027 Snagit Replacement Guide (Mac):** [docs/snagit-2027-renewal-mac-guide.md](docs/snagit-2027-renewal-mac-guide.md) and [snapapp.im/snagit-alternative-mac](https://snapapp.im/snagit-alternative-mac) (5-Seat Team $149 once / Unlimited Org $299 once vs $48/seat/yr Snagit Business).
