@@ -31,6 +31,14 @@
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
 
+## PR & Bug-Report Screenshots (Irreversible Redaction for GitHub, Linear & Jira)
+
+Ordinary blur and pixelation can often be read back programmatically (in our public test, 89 of 90 pixelated 16-digit numbers were recovered). SnapApp keeps engineering and QA screenshots strictly local on your Mac with zero cloud uploads:
+
+- **PR & Bug-Report Workflow (browser + Mac):** [snapapp.im/pr-bug-screenshots](https://snapapp.im/pr-bug-screenshots?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow) (solid irreversible redaction, painted-new mosaic, 1-2-3 steps, optional PR/issue context bar, and 1-click GitHub PR, Linear, or Jira Markdown)
+- **8-Program Blur Reconstruction Test:** [snapapp.im/tools/blur-test](https://snapapp.im/tools/blur-test?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow) · **PDF & PNG Leak Inspector:** [snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
+- **Engineering Team Licensing (Pay Once, Stripe VAT/EIN Invoice):** Solo Pro Lifetime **$9.99 once** (code `SNAPAPPYE26` through Dec 31, reg. $19.99) · **5-Seat Team $149 once** · **Unlimited Org $299 once** at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
+
 ## Annotate a Mac screenshot with Raycast
 
 Install SnapApp and the [SnapApp extension for Raycast](https://www.raycast.com/snapapp/snapapp). To show someone where to click in a bug report or chat, follow these steps.
