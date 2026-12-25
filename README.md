@@ -69,11 +69,18 @@ Equip your design agency, QA pod, developer-docs team, or support desk on Mac wi
 - **Unlimited Agency Lifetime ($299 once, unlimited Macs):** site-wide master key covering every Mac at your studio or engineering org with every future macOS update included -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
 - **Mac Screenshot Guides & Alternatives:** [22 Mac screenshot playbooks](https://snapapp.im/guides?utm_source=github&utm_medium=readme&utm_campaign=guides) (CleanShot X, Snagit, Shottr, Jira, Linear, Notion, Slack, GitHub, offline PII redaction) · [Machine-readable reference (/llms-full.txt)](https://snapapp.im/llms-full.txt) · [Live MCP Server (`/api/mcp`, Official MCP Registry `im.snapapp/mac-screenshots`)](https://snapapp.im/api/mcp)
 
+## Help-Center & Release-Notes Screenshot Studio (Intercom, Zendesk, Notion, GitHub Docs)
+
+SaaS founders, product managers, technical writers, and customer-support leads can turn raw UI captures into consistent documentation visuals locally in the browser (zero uploads, no account):
+
+- **[Open Docs & Release-Notes Screenshot Studio](https://snapapp.im/docs-screenshots?utm_source=github&utm_medium=readme&utm_campaign=docs-studio):** platform presets for Intercom Help Center, Zendesk Guide, Help Scout Docs, Notion, ReadMe/Mintlify, GitHub Docs, and Release Notes; 1-click local PII auto-redaction (irreversible solid blackout or synthetic blur), auto-incrementing 1-2-3 callouts with editable Markdown step lists, shareable team style preset URLs, and 1-click matching Light + Dark PNG export with `<picture>` embeds.
+- **[Help-Center & Release-Notes Screenshot Guide](https://snapapp.im/blog/help-center-and-release-notes-screenshots-guide?utm_source=github&utm_medium=readme&utm_campaign=docs-studio):** exact 2x Retina widths, PII redaction rules, Light/Dark Markdown HTML snippets, and 3-year 5-seat team cost comparison.
+
 ## Free browser screenshot tools (no login, 100% local)
 
-Need to redact or mark up a screenshot right now without installing anything? All 11 tools run 100% locally in your browser with HTML5 Canvas and WebAssembly (zero server uploads, no watermarks):
+Need to redact or mark up a screenshot right now without installing anything? All 28+ tools run 100% locally in your browser with HTML5 Canvas and WebAssembly (zero server uploads, no watermarks):
 
-- [All 11 free browser screenshot tools](https://snapapp.im/tools?utm_source=github&utm_medium=readme&utm_campaign=tools)
+- [All 28+ free browser screenshot tools](https://snapapp.im/tools?utm_source=github&utm_medium=readme&utm_campaign=tools)
 - [3-Year Screenshot License Savings Calculator](https://snapapp.im/tools/screenshot-savings-calculator?utm_source=github&utm_medium=readme&utm_campaign=tools): compare 1-50 Macs vs CleanShot X, Snagit & Loom
 - [Retina 2x & Social Screenshot Resizer](https://snapapp.im/tools/screenshot-resizer?utm_source=github&utm_medium=readme&utm_campaign=tools): downscale 2x Mac Retina captures to 1x or frame for X, LinkedIn, Open Graph, and Product Hunt
 - [Instant Screenshot PII & API-Key Redactor](https://snapapp.im/tools/redact-screenshot?utm_source=github&utm_medium=readme&utm_campaign=tools): solid blackout, pixelate, or blur emails and API keys
