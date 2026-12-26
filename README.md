@@ -314,3 +314,16 @@ Runnable StackBlitz demos for SnapApp Annotate SDK ($199/$499/$1,490 once): [QA 
 - **Instant Free SnapApp Workspace Account (no email wait):** [https://snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
 - **Tiptap 2 & 3 Image Editor (`tiptap-image-editor@1.0.0`, MIT on npm):** `npm install tiptap-image-editor` | [npm package](https://www.npmjs.com/package/tiptap-image-editor) | [live demo](https://snapapp.im/annotate/tiptap) | [StackBlitz sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
 - **7 Drop-In MIT QA, PR, Linear, Jira, Docs & CI Redaction Templates:** [self-hosted-bug-report-widget/templates](https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates) and [PR Secret-Redaction CI Workflow](https://github.com/founden-bot/hide-secrets-in-screenshots/blob/main/examples/pr-screenshot-redaction-check.yml).
+
+## Q1 2027 Product Launch, Release Notes & Customer Onboarding Workflows
+
+Built for SaaS product managers, customer-onboarding and help-center teams, indie founders, and macOS power users producing release notes, changelogs, and tutorials without monthly seat fees:
+
+- **Zero-Install Web Demo (100% local, zero uploads):** https://snapapp.im/#try-preview (switch between Onboarding Steps, Release Notes, Help-Center PII, and Bug Report samples, or press Cmd+V to paste your own capture)
+- **Q1 2027 Launch & Onboarding Hub:** https://snapapp.im/product-launch-screenshots
+- **Help-Center & Release-Notes Studio (Intercom, Zendesk, Help Scout, Notion, ReadMe, GitHub Docs):** https://snapapp.im/docs-screenshots
+- **Changelog & Launch Card Maker (X, LinkedIn, Product Hunt):** https://snapapp.im/tools/changelog-card-maker
+- **Step-by-Step Customer Onboarding Guide Maker (Mac + Chrome/Firefox/Edge):** https://snapapp.im/step-by-step-guide-maker-mac
+- **Adobe Express & Canva Add-ons:** https://snapapp.im/adobe-express and https://snapapp.im/canva
+- **Open 2027 Launch & Onboarding TCO Dataset (CC-BY-4.0, Scribe / Tango / Loom / CleanShot X / Snagit vs SnapApp):** https://doi.org/10.5281/zenodo.25653956
+- **Instant Self-Serve Stripe Mac & Team Licensing:** Solo Pro Lifetime (`$9.99` Year-End with `SNAPAPPYE26` through Dec 31, normally `$19.99` once at https://snapapp.im/pricing#buy) and Mac Team packs (`$149` for 5 Macs, `$249` for 10 Macs, `$299` Unlimited Org once at https://snapapp.im/teams) with automatic Stripe VAT/EIN invoicing.
