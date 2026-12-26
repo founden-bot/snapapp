@@ -293,3 +293,17 @@ Customize and copy 8 QA bug-report and SOP step-guide templates formatted native
 - Full LLM catalog: https://snapapp.im/llms.txt and https://snapapp.im/llms-full.txt
 - Official MCP Registry (`im.snapapp/mac-screenshots` v1.7.0, 15 read-only tools): https://snapapp.im/api/mcp
 - Open-source MIT Self-Hosted Bug-Report Widget (Jira / Linear / GitHub Issues): https://github.com/founden-bot/self-hosted-bug-report-widget
+
+
+## CI / PR Screenshot & PDF Redaction Leak Check (GitHub Action)
+
+Catch unflattened PDF black boxes over live text, Acropalypse trailing PNG/JPEG bytes, and EXIF/GPS/Author leaks in pull requests with zero dependencies:
+
+```yaml
+- uses: founden-bot/hide-secrets-in-screenshots@v1.1.0
+  with:
+    paths: "docs,public"
+    fail-on: "high"
+```
+
+Runnable StackBlitz demos for SnapApp Annotate SDK ($199/$499/$1,490 once): [QA Bug Report Widget](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/bug-report-qa) · [Tiptap 3](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react) · [Uppy](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/uppy-react) · [CKEditor 5](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/ckeditor5-react).
