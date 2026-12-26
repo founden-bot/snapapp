@@ -307,3 +307,10 @@ Catch unflattened PDF black boxes over live text, Acropalypse trailing PNG/JPEG 
 ```
 
 Runnable StackBlitz demos for SnapApp Annotate SDK ($199/$499/$1,490 once): [QA Bug Report Widget](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/bug-report-qa) · [Tiptap 3](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react) · [Uppy](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/uppy-react) · [CKEditor 5](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/ckeditor5-react).
+
+## Live Zero-Install Bug-Report Demo, Tiptap npm Package & Free Workspace
+
+- **Zero-Install Bug-Report Demo (try in browser right now):** [https://snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20`: 5 Macs for $119.20 once instead of $149).
+- **Instant Free SnapApp Workspace Account (no email wait):** [https://snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
+- **Tiptap 2 & 3 Image Editor (`tiptap-image-editor@1.0.0`, MIT on npm):** `npm install tiptap-image-editor` | [npm package](https://www.npmjs.com/package/tiptap-image-editor) | [live demo](https://snapapp.im/annotate/tiptap) | [StackBlitz sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
+- **7 Drop-In MIT QA, PR, Linear, Jira, Docs & CI Redaction Templates:** [self-hosted-bug-report-widget/templates](https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates) and [PR Secret-Redaction CI Workflow](https://github.com/founden-bot/hide-secrets-in-screenshots/blob/main/examples/pr-screenshot-redaction-check.yml).
