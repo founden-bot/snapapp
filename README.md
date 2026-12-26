@@ -276,3 +276,7 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 
 - **Comparisons (verified December 26, 2026):** [Folge alternative ($89 personal / $155 work vs SnapApp one-time)](https://snapapp.im/folge-alternative-mac) | [Scribe alternative](https://snapapp.im/scribe-alternative-mac) | [Tango alternative](https://snapapp.im/tango-alternative-mac) | [Live Numbered Steps + Markdown Builder](https://snapapp.im/tools/numbered-steps-screenshot)
 - **Official MCP Registry (`im.snapapp/mac-screenshots` v1.5.0):** Streamable HTTP endpoint at `https://snapapp.im/api/mcp` for CleanShot X, Snagit, Scribe, Tango, and Folge 2027 renewal audits, local redaction, and JS SDK discovery.
+
+## Bug-Report & SOP Step-Guide Templates (Jira, Linear, Notion, GitHub Issues)
+
+Customize and copy 8 QA bug-report and SOP step-guide templates formatted natively for Jira Wiki Markup, Linear, Notion, and GitHub Issues at [snapapp.im/templates](https://snapapp.im/templates) (also documented in [docs/bug-report-and-sop-templates.md](docs/bug-report-and-sop-templates.md) and via our read-only MCP tool `get_bug_report_and_sop_templates` on `https://snapapp.im/api/mcp`). Self-serve Multi-Seat Mac Team Bundles (**5 seats $149**, **10 seats $249**, **25 seats $499 once** with instant single-use keys, CSV seat export, and Stripe VAT/EIN invoice) are available at [snapapp.im/teams](https://snapapp.im/teams).
