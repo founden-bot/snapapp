@@ -14,7 +14,7 @@
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
   <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a> ·
   <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy">SnapApp Pro (50% off through Dec 31)</a> ·
-  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo">Teams (5 Macs $149 once)</a> ·
+  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo">Team licence (from $149, once)</a> ·
   <a href="https://snapapp.itch.io/snapapp-pro-mac">Pro Lifetime on itch.io ($9.99)</a>
 </p>
 
@@ -78,12 +78,18 @@ Just switched from Windows to a Mac? Built-in `Shift + Command + 5` handles basi
 - **Full 12-feature Windows 11 Snipping Tool vs macOS Shift+Command+5 matrix:** [snapapp.im/windows-snipping-tool-vs-mac-screenshot](https://snapapp.im/windows-snipping-tool-vs-mac-screenshot?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
 - **Honest scope:** SnapApp takes and marks up still pictures on your Mac, long scrolling ones included. Use macOS `Shift + Command + 5` for quick screen video, or CleanShot X for cloud video links.
 
-## Team Lifetime Packs (no per-seat subscription)
+## Mac screenshot team licence, paid once (5, 10 or unlimited Macs)
 
-Equip your design agency, QA pod, developer-docs team, or support desk on Mac with one payment and zero cloud uploads:
+SnapApp Pro for a team is a one-time purchase. There is no subscription, no renewal and no fee for later versions, and every screenshot stays on the Mac it was taken on.
 
-- **5-Seat Team Lifetime ($149 once, $29.80/Mac):** 5 single-use Lifetime Pro keys delivered immediately with a Stripe VAT/EIN invoice -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
-- **Unlimited Agency Lifetime ($299 once, unlimited Macs):** site-wide master key covering every Mac at your studio or engineering org with every future macOS update included -> [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams)
+| Macs | Price, once | What arrives by email |
+| --- | --- | --- |
+| 5 | **$149** ($29.80 a Mac) | 5 single-use Lifetime keys and a Stripe VAT/EIN invoice |
+| 10 | **$249** ($24.90 a Mac) | 10 single-use Lifetime keys and a Stripe VAT/EIN invoice |
+| Every Mac in the organization | **$299** | One Lifetime key for all of them and a Stripe VAT/EIN invoice |
+
+Buy by card at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams), with 30 days to change your mind.
+
 - **Mac Screenshot Guides & Alternatives:** [22 Mac screenshot playbooks](https://snapapp.im/guides?utm_source=github&utm_medium=readme&utm_campaign=guides) (CleanShot X, Snagit, Shottr, Jira, Linear, Notion, Slack, GitHub, offline PII redaction) · [Machine-readable reference (/llms-full.txt)](https://snapapp.im/llms-full.txt) · [Live MCP Server (`/api/mcp`, Official MCP Registry `im.snapapp/mac-screenshots`)](https://snapapp.im/api/mcp)
 
 ## Help-Center & Release-Notes Screenshot Studio (Intercom, Zendesk, Notion, GitHub Docs)
@@ -279,4 +285,4 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 
 ## Bug-Report & SOP Step-Guide Templates (Jira, Linear, Notion, GitHub Issues)
 
-Customize and copy 8 QA bug-report and SOP step-guide templates formatted natively for Jira Wiki Markup, Linear, Notion, and GitHub Issues at [snapapp.im/templates](https://snapapp.im/templates) (also documented in [docs/bug-report-and-sop-templates.md](docs/bug-report-and-sop-templates.md) and via our read-only MCP tool `get_bug_report_and_sop_templates` on `https://snapapp.im/api/mcp`). Self-serve Multi-Seat Mac Team Bundles (**5 seats $149**, **10 seats $249**, **25 seats $499 once** with instant single-use keys, CSV seat export, and Stripe VAT/EIN invoice) are available at [snapapp.im/teams](https://snapapp.im/teams).
+Customize and copy 8 QA bug-report and SOP step-guide templates formatted natively for Jira Wiki Markup, Linear, Notion, and GitHub Issues at [snapapp.im/templates](https://snapapp.im/templates) (also documented in [docs/bug-report-and-sop-templates.md](docs/bug-report-and-sop-templates.md) and via our read-only MCP tool `get_bug_report_and_sop_templates` on `https://snapapp.im/api/mcp`). Mac team licences (**5 Macs $149**, **10 Macs $249**, **unlimited $299**, paid once, with a Stripe VAT/EIN invoice) are available at [snapapp.im/teams](https://snapapp.im/teams).

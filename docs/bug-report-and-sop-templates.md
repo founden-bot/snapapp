@@ -30,6 +30,6 @@ Equip QA, customer-support, and product-documentation Mac teams once on Stripe C
 | --- | --- | --- | --- |
 | **5-Seat Mac Team Bundle** | **$149 once** | $29.80 | Saves $1,651 (92%) |
 | **10-Seat Mac Team Bundle** | **$249 once** | $24.90 | Saves $3,351 (93%) |
-| **25-Seat Mac Team Bundle** | **$499 once** | $19.96 | Saves $8,501 (94%) |
+| **Unlimited (shown for 25 Macs)** | **$299 once** | $11.96 | Saves $8,701 (97%) |
 
 Order self-serve: https://snapapp.im/teams
