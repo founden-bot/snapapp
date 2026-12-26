@@ -265,3 +265,14 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 - **January 2027 Snagit Replacement Guide (Mac):** [docs/snagit-2027-renewal-mac-guide.md](docs/snagit-2027-renewal-mac-guide.md) and [snapapp.im/snagit-alternative-mac](https://snapapp.im/snagit-alternative-mac) (5-Seat Team $149 once / Unlimited Org $299 once vs $48/seat/yr Snagit Business).
 
 - **January 2027 CleanShot X & Snagit Renewal Audit (Indie Devs, Tech Writers & QA):** [Interactive 3-year seat calculator & hybrid video-split PDF](https://snapapp.im/mac-screenshot-renewal-audit) | [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative) | [Snagit alternative](https://snapapp.im/snagit-alternative-mac)
+
+## Hide API Keys & Passwords in Screenshots (Browser + Claude Code Hook + Zenodo Benchmark)
+
+- **Free browser tool (100% local, zero uploads):** [snapapp.im/tools/hide-secrets-in-screenshot](https://snapapp.im/tools/hide-secrets-in-screenshot) automatically finds API keys, JWTs, passwords, database URLs, emails, phones, card numbers, IBANs, IPs, and user paths on your computer and covers them with consistent solid labelled bars (`[API_KEY_1]`, `[PASSWORD_1]`) or exports safe text for ChatGPT, Claude, and Cursor.
+- **Open-source MIT CLI & Claude Code `PreToolUse` Read hook:** [founden-bot/hide-secrets-in-screenshots](https://github.com/founden-bot/hide-secrets-in-screenshots) (also includes a pre-commit scanner for repository screenshots).
+- **Reproducible 112-Image Empirical Benchmark (DOI):** [10.5281/zenodo.25643298](https://zenodo.org/records/25643298) (670 of 672 synthetic secrets covered completely, 99.7%, checked December 26, 2026).
+
+## Offline Step-by-Step Guide Makers Compared for 2027 (Scribe, Tango, Folge vs SnapApp)
+
+- **Comparisons (verified December 26, 2026):** [Folge alternative ($89 personal / $155 work vs SnapApp one-time)](https://snapapp.im/folge-alternative-mac) | [Scribe alternative](https://snapapp.im/scribe-alternative-mac) | [Tango alternative](https://snapapp.im/tango-alternative-mac) | [Live Numbered Steps + Markdown Builder](https://snapapp.im/tools/numbered-steps-screenshot)
+- **Official MCP Registry (`im.snapapp/mac-screenshots` v1.5.0):** Streamable HTTP endpoint at `https://snapapp.im/api/mcp` for CleanShot X, Snagit, Scribe, Tango, and Folge 2027 renewal audits, local redaction, and JS SDK discovery.
