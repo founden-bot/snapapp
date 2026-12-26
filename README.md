@@ -281,8 +281,15 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 ## Offline Step-by-Step Guide Makers Compared for 2027 (Scribe, Tango, Folge vs SnapApp)
 
 - **Comparisons (verified December 26, 2026):** [Folge alternative ($89 personal / $155 work vs SnapApp one-time)](https://snapapp.im/folge-alternative-mac) | [Scribe alternative](https://snapapp.im/scribe-alternative-mac) | [Tango alternative](https://snapapp.im/tango-alternative-mac) | [Live Numbered Steps + Markdown Builder](https://snapapp.im/tools/numbered-steps-screenshot)
-- **Official MCP Registry (`im.snapapp/mac-screenshots` v1.5.0):** Streamable HTTP endpoint at `https://snapapp.im/api/mcp` for CleanShot X, Snagit, Scribe, Tango, and Folge 2027 renewal audits, local redaction, and JS SDK discovery.
+- **Official MCP Registry (`im.snapapp/mac-screenshots` v1.7.0):** Streamable HTTP endpoint at `https://snapapp.im/api/mcp` for CleanShot X, Snagit, Scribe, Tango, and Folge 2027 renewal audits, local redaction, and JS SDK discovery.
 
 ## Bug-Report & SOP Step-Guide Templates (Jira, Linear, Notion, GitHub Issues)
 
 Customize and copy 8 QA bug-report and SOP step-guide templates formatted natively for Jira Wiki Markup, Linear, Notion, and GitHub Issues at [snapapp.im/templates](https://snapapp.im/templates) (also documented in [docs/bug-report-and-sop-templates.md](docs/bug-report-and-sop-templates.md) and via our read-only MCP tool `get_bug_report_and_sop_templates` on `https://snapapp.im/api/mcp`). Mac team licences (**5 Macs $149**, **10 Macs $249**, **unlimited $299**, paid once, with a Stripe VAT/EIN invoice) are available at [snapapp.im/teams](https://snapapp.im/teams).
+
+### Machine-Readable Specs & Official MCP Server
+
+- Agent buyer & developer guide: https://snapapp.im/agents.md
+- Full LLM catalog: https://snapapp.im/llms.txt and https://snapapp.im/llms-full.txt
+- Official MCP Registry (`im.snapapp/mac-screenshots` v1.7.0, 15 read-only tools): https://snapapp.im/api/mcp
+- Open-source MIT Self-Hosted Bug-Report Widget (Jira / Linear / GitHub Issues): https://github.com/founden-bot/self-hosted-bug-report-widget
