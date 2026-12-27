@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/founden-bot/snapapp",
+  "public_key": "pk_JTpSG3EQjogOPmWAnXvkr",
+  "projectTitle": "SnapApp: Snipping Tool for Mac",
+  "description": "Native Mac app that snips any part of the screen, marks it up with arrows, text, highlights and numbered steps, blurs or redacts parts, copies text out of a picture and joins a scrolled page into one. Everything stays on the Mac. For people used to the Windows Snipping Tool, and for teams that write guides and bug reports.",
+  "excludeFolders": ["vscode"],
+  "rules": [
+    "Install on macOS 14 or later: brew install --cask founden-bot/tap/snapapp, or from the Mac App Store.",
+    "Snipping, marking up and copying are free, at work too. SnapApp Pro adds redaction, copying text from a picture and numbered steps: $1.99 a month, $9.99 a year or $19.99 once, at https://snapapp.im/pricing",
+    "For teams: 5 Macs $149, 10 Macs $249 or every Mac of an organization $299, paid once with an invoice, at https://snapapp.im/teams"
+  ]
+}
