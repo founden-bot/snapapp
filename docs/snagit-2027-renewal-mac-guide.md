@@ -5,14 +5,14 @@ TechSmith Snagit sells strictly as an annual subscription ($39/user/year Individ
 - **Free 16:9 & 4:3 Sales Deck / Course Screenshot Studio (zero uploads):** https://snapapp.im/sales-deck-screenshots
 - **Snagit vs SnapApp Full Feature & 3-Year Cost Comparison:** https://snapapp.im/snagit-alternative-mac
 - **2027 Renewal & Workflow Guide:** https://snapapp.im/blog/snagit-alternative-mac-presales-decks-course-creators-2027
-- **Team & Unlimited Org Stripe Packs ($149 / $299 once):** https://snapapp.im/teams
+- **Team & Unlimited Org Stripe Packs ($79 / $299 once):** https://snapapp.im/teams
 
 ## 3-Year Cost Comparison (Verified December 25, 2026)
 
 | Seats (macOS) | Snagit Subscription (3 yrs) | SnapApp One-Time License | 3-Year Savings |
 | --- | --- | --- | --- |
 | 1 Mac (Solo / Course Creator) | $117 ($39/yr Individual) | $19.99 once ($10 with `SNAPAPPYE26` through Dec 31) | Save $97 to $107 (83% to 91%) |
-| 5 Macs (Presales / PMM Pod) | $720 ($48/seat/yr Business) | $149 once (5-Seat Team Lifetime) | Save $571 (79%) |
+| 5 Macs (Presales / PMM Pod) | $720 ($48/seat/yr Business) | $79 once (5-Seat Team Lifetime) | Save $641 (89%) |
 | 15 Macs (Solutions & GTM) | $2,160 ($48/seat/yr Business) | $299 once (Unlimited Org Lifetime) | Save $1,861 (86%) |
 | 30 Macs (Org-Wide Rollout) | $4,320 ($48/seat/yr Business) | $299 once (Unlimited Org Lifetime) | Save $4,021 (93%) |
 
