@@ -28,8 +28,8 @@ Equip QA, customer-support, and product-documentation Mac teams once on Stripe C
 
 | Bundle | One-Time Price | Per Mac | 3-Year Savings vs CleanShot Cloud Pro |
 | --- | --- | --- | --- |
-| **5-Seat Mac Team Bundle** | **$149 once** | $29.80 | Saves $1,651 (92%) |
-| **10-Seat Mac Team Bundle** | **$249 once** | $24.90 | Saves $3,351 (93%) |
+| **5-Seat Mac Team Bundle** | **$79 once** | $15.80 | Saves $1,721 (96%) |
+| **10-Seat Mac Team Bundle** | **$139 once** | $13.90 | Saves $3,461 (96%) |
 | **Unlimited (shown for 25 Macs)** | **$299 once** | $11.96 | Saves $8,701 (97%) |
 
 Order self-serve: https://snapapp.im/teams
