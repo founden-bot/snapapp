@@ -1,0 +1,138 @@
+{
+  "name": "snapapp-markup",
+  "displayName": "SnapApp Markup — Screenshot Annotate & Safe Redact",
+  "description": "Annotate, add numbered steps, crop, and destructively Safe Redact screenshots inside VS Code before committing to docs or pasting into AI chats. 100% offline.",
+  "version": "1.0.0",
+  "publisher": "snapapp",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "homepage": "https://snapapp.im/vscode",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/snapapp.git",
+    "directory": "vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/founden-bot/snapapp/issues"
+  },
+  "qna": "https://snapapp.im/vscode#faq",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "screenshot",
+    "annotate",
+    "redact",
+    "safe redact",
+    "image editor",
+    "blur",
+    "arrows",
+    "numbered steps",
+    "markdown",
+    "docs",
+    "pii",
+    "claude",
+    "cursor"
+  ],
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onCustomEditor:snapapp.markupEditor",
+    "onCommand:snapapp.openImage",
+    "onCommand:snapapp.annotateClipboard",
+    "onCommand:snapapp.checkPro",
+    "onCommand:snapapp.upgradePro"
+  ],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "snapapp.markupEditor",
+        "displayName": "SnapApp Markup (Annotate & Redact)",
+        "selector": [
+          {
+            "filenamePattern": "*.{png,jpg,jpeg,webp,PNG,JPG,JPEG,WEBP}"
+          }
+        ],
+        "priority": "option"
+      }
+    ],
+    "commands": [
+      {
+        "command": "snapapp.openImage",
+        "title": "Markup & Safe Redact Image",
+        "category": "SnapApp",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "snapapp.annotateClipboard",
+        "title": "Paste & Annotate Screenshot (Markdown)",
+        "category": "SnapApp",
+        "icon": "$(clippy)"
+      },
+      {
+        "command": "snapapp.checkPro",
+        "title": "Check Pro License Status",
+        "category": "SnapApp"
+      },
+      {
+        "command": "snapapp.upgradePro",
+        "title": "Unlock Unlimited Pro",
+        "category": "SnapApp"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "snapapp.openImage",
+          "when": "resourceExtname =~ /^\\.(png|jpe?g|webp)$/i",
+          "group": "navigation@10"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "snapapp.openImage",
+          "when": "resourceExtname =~ /^\\.(png|jpe?g|webp)$/i && activeCustomEditorId != 'snapapp.markupEditor'",
+          "group": "navigation@1"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "snapapp.annotateClipboard",
+          "when": "editorLangId == markdown || editorLangId == mdx",
+          "group": "navigation@10"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "SnapApp Markup",
+      "properties": {
+        "snapapp.screenshotsFolder": {
+          "type": "string",
+          "default": "",
+          "description": "Relative folder where pasted screenshots are saved (e.g. docs/images). Leave empty to save beside the active Markdown file."
+        },
+        "snapapp.filenamePrefix": {
+          "type": "string",
+          "default": "screenshot",
+          "description": "Filename prefix used when saving new pasted or copied screenshots."
+        },
+        "snapapp.defaultRedactStyle": {
+          "type": "string",
+          "enum": [
+            "solid",
+            "mosaic"
+          ],
+          "default": "solid",
+          "description": "Default pixel-destroying Safe Redact style (solid blackout or synthetic mosaic)."
+        }
+      }
+    }
+  }
+}
