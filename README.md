@@ -14,7 +14,7 @@
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
   <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a> ·
   <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy">SnapApp Pro (50% off through Dec 31)</a> ·
-  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo">Team licence (from $149, once)</a> ·
+  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo">Team licence (from $79, once)</a> ·
   <a href="https://snapapp.itch.io/snapapp-pro-mac">Pro Lifetime on itch.io ($9.99)</a>
 </p>
 
@@ -38,7 +38,7 @@ Preparing January 2027 SOC 2, ISO 27001, HIPAA, GDPR, or financial-close audits,
 - **Regulated-Teams Local Redaction Hub:** [snapapp.im/compliance-screenshots](https://snapapp.im/compliance-screenshots?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (department playbooks, zero-upload browser redactor, and local vs cloud comparison)
 - **IT Security Architecture & 1-Click Vendor Review PDF:** [snapapp.im/security](https://snapapp.im/security?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (exact firewall allowlist, Apple notarization, zero-keylogger Steps Recorder proof, and InfoSec Q&A)
 - **Open-Source CLI Audit Scanner:** [tools/redaction-leak-check](https://github.com/founden-bot/snapapp/tree/main/tools/redaction-leak-check) + [browser inspector](https://snapapp.im/tools/redaction-leak-check?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (catches PDF black boxes over live text, Acropalypse trailing bytes, and EXIF/tEXt metadata locally)
-- **One-Time Team Licensing (Zero 2027 Renewals):** 5-Seat Team **$149 once** or Unlimited Org **$299 once** with instant Stripe VAT/EIN tax invoice at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027)
+- **One-Time Team Licensing (Zero 2027 Renewals):** 5-Seat Team **$79 once** or Unlimited Org **$299 once** with instant Stripe VAT/EIN tax invoice at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027)
 
 ## PR & Bug-Report Screenshots (Irreversible Redaction for GitHub, Linear & Jira)
 
@@ -46,7 +46,7 @@ Ordinary blur and pixelation can often be read back programmatically (in our pub
 
 - **PR & Bug-Report Workflow (browser + Mac):** [snapapp.im/pr-bug-screenshots](https://snapapp.im/pr-bug-screenshots?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow) (solid irreversible redaction, painted-new mosaic, 1-2-3 steps, optional PR/issue context bar, and 1-click GitHub PR, Linear, or Jira Markdown)
 - **8-Program Blur Reconstruction Test:** [snapapp.im/tools/blur-test](https://snapapp.im/tools/blur-test?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow) · **PDF & PNG Leak Inspector:** [snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
-- **Engineering Team Licensing (Pay Once, Stripe VAT/EIN Invoice):** Solo Pro Lifetime **$9.99 once** (code `SNAPAPPYE26` through Dec 31, reg. $19.99) · **5-Seat Team $149 once** · **Unlimited Org $299 once** at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
+- **Engineering Team Licensing (Pay Once, Stripe VAT/EIN Invoice):** Solo Pro Lifetime **$9.99 once** (code `SNAPAPPYE26` through Dec 31, reg. $19.99) · **5-Seat Team $79 once** · **Unlimited Org $299 once** at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
 
 ## Annotate a Mac screenshot with Raycast
 
@@ -84,8 +84,8 @@ SnapApp Pro for a team is a one-time purchase. There is no subscription, no rene
 
 | Macs | Price, once | What arrives by email |
 | --- | --- | --- |
-| 5 | **$149** ($29.80 a Mac) | 5 single-use Lifetime keys and a Stripe VAT/EIN invoice |
-| 10 | **$249** ($24.90 a Mac) | 10 single-use Lifetime keys and a Stripe VAT/EIN invoice |
+| 5 | **$79** ($15.80 a Mac) | 5 single-use Lifetime keys and a Stripe VAT/EIN invoice |
+| 10 | **$139** ($13.90 a Mac) | 10 single-use Lifetime keys and a Stripe VAT/EIN invoice |
 | Every Mac in the organization | **$299** | One Lifetime key for all of them and a Stripe VAT/EIN invoice |
 
 Buy by card at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=teams), with 30 days to change your mind.
@@ -229,7 +229,7 @@ From version 0.3.48, SnapApp reads each snip on your Mac when you copy it, and a
 
 The card never takes the keyboard, so you can paste right away, and it goes by itself. It does not look for names, street addresses or faces: cover those by hand. Nothing is uploaded. The direct download and Homebrew have it now; the App Store version follows.
 
-For support, QA, documentation, and design teams on Mac: [Team Lifetime licences](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo) are $149 once for 5 Macs or $299 once for unlimited Macs (with instant Stripe VAT/EIN invoice, zero per-seat renewals). SnapApp Pro Lifetime is also on [itch.io for $9.99](https://snapapp.itch.io/snapapp-pro-mac).
+For support, QA, documentation, and design teams on Mac: [Team Lifetime licences](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=repo) are $79 once for 5 Macs or $299 once for unlimited Macs (with instant Stripe VAT/EIN invoice, zero per-seat renewals). SnapApp Pro Lifetime is also on [itch.io for $9.99](https://snapapp.itch.io/snapapp-pro-mac).
 
 ## Download
 
@@ -256,7 +256,7 @@ SnapApp is made by O-mega Enterprise, Inc.
 - **CleanShot X vs SnapApp (2027):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/cleanshot-x-vs-snapapp.html
 - **Snagit Mac vs SnapApp (2027):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/snagit-vs-snapapp.html
 - **PII Redaction & Offline OCR Security Audit:** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/pii-redaction-ocr-audit.html
-- **Mac Team Licensing TCO Guide ($149 5-Mac / $299 Unlimited Agency):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-team-licensing-tco.html
+- **Mac Team Licensing TCO Guide ($79 5-Mac / $299 Unlimited Agency):** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-team-licensing-tco.html
 - **Permanent Zenodo DOIs:** https://zenodo.org/records/25141628 | https://zenodo.org/records/25141630 | https://zenodo.org/records/25141634
 
 ## Developer CLI & macOS Automation Integrations
@@ -278,7 +278,7 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 ## Sales Decks, RFP Visuals, QBR Callouts & Course Tutorials (2027 Snagit Alternative)
 
 - **16:9 & 4:3 Sales Deck & Course Screenshot Studio (free, zero uploads):** [snapapp.im/sales-deck-screenshots](https://snapapp.im/sales-deck-screenshots) (frame walkthrough slides, 1-click customer-data redaction, numbered 1-2-3 steps, January 2027 Snagit Renewal Calculator & 1-page PDF brief).
-- **January 2027 Snagit Replacement Guide (Mac):** [docs/snagit-2027-renewal-mac-guide.md](docs/snagit-2027-renewal-mac-guide.md) and [snapapp.im/snagit-alternative-mac](https://snapapp.im/snagit-alternative-mac) (5-Seat Team $149 once / Unlimited Org $299 once vs $48/seat/yr Snagit Business).
+- **January 2027 Snagit Replacement Guide (Mac):** [docs/snagit-2027-renewal-mac-guide.md](docs/snagit-2027-renewal-mac-guide.md) and [snapapp.im/snagit-alternative-mac](https://snapapp.im/snagit-alternative-mac) (5-Seat Team $79 once / Unlimited Org $299 once vs $48/seat/yr Snagit Business).
 
 - **January 2027 CleanShot X & Snagit Renewal Audit (Indie Devs, Tech Writers & QA):** [Interactive 3-year seat calculator & hybrid video-split PDF](https://snapapp.im/mac-screenshot-renewal-audit) | [CleanShot X alternative](https://snapapp.im/cleanshot-x-alternative) | [Snagit alternative](https://snapapp.im/snagit-alternative-mac)
 
@@ -295,7 +295,7 @@ SnapApp registers the native `snapapp://` URL scheme (`snapapp://capture`, `snap
 
 ## Bug-Report & SOP Step-Guide Templates (Jira, Linear, Notion, GitHub Issues)
 
-Customize and copy 8 QA bug-report and SOP step-guide templates formatted natively for Jira Wiki Markup, Linear, Notion, and GitHub Issues at [snapapp.im/templates](https://snapapp.im/templates) (also documented in [docs/bug-report-and-sop-templates.md](docs/bug-report-and-sop-templates.md) and via our read-only MCP tool `get_bug_report_and_sop_templates` on `https://snapapp.im/api/mcp`). Mac team licences (**5 Macs $149**, **10 Macs $249**, **unlimited $299**, paid once, with a Stripe VAT/EIN invoice) are available at [snapapp.im/teams](https://snapapp.im/teams).
+Customize and copy 8 QA bug-report and SOP step-guide templates formatted natively for Jira Wiki Markup, Linear, Notion, and GitHub Issues at [snapapp.im/templates](https://snapapp.im/templates) (also documented in [docs/bug-report-and-sop-templates.md](docs/bug-report-and-sop-templates.md) and via our read-only MCP tool `get_bug_report_and_sop_templates` on `https://snapapp.im/api/mcp`). Mac team licences (**5 Macs $79**, **10 Macs $139**, **unlimited $299**, paid once, with a Stripe VAT/EIN invoice) are available at [snapapp.im/teams](https://snapapp.im/teams).
 
 ### Machine-Readable Specs & Official MCP Server
 
@@ -320,7 +320,7 @@ Runnable StackBlitz demos for SnapApp Annotate SDK ($199/$499/$1,490 once): [QA 
 
 ## Live Zero-Install Bug-Report Demo, Tiptap npm Package & Free Workspace
 
-- **Zero-Install Bug-Report Demo (try in browser right now):** [https://snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20`: 5 Macs for $119.20 once instead of $149).
+- **Zero-Install Bug-Report Demo (try in browser right now):** [https://snapapp.im/s/demo-bug-report](https://snapapp.im/s/demo-bug-report) (includes 20% off Mac Team Packs with `TEAMSHARE20`: 5 Macs for $63.20 once instead of $79).
 - **Instant Free SnapApp Workspace Account (no email wait):** [https://snapapp.im/login?mode=signup&next=/app](https://snapapp.im/login?mode=signup&next=/app).
 - **Tiptap 2 & 3 Image Editor (`tiptap-image-editor@1.0.0`, MIT on npm):** `npm install tiptap-image-editor` | [npm package](https://www.npmjs.com/package/tiptap-image-editor) | [live demo](https://snapapp.im/annotate/tiptap) | [StackBlitz sandbox](https://stackblitz.com/github/founden-bot/snapapp-annotate/tree/main/examples/tiptap-react).
 - **7 Drop-In MIT QA, PR, Linear, Jira, Docs & CI Redaction Templates:** [self-hosted-bug-report-widget/templates](https://github.com/founden-bot/self-hosted-bug-report-widget/tree/main/templates) and [PR Secret-Redaction CI Workflow](https://github.com/founden-bot/hide-secrets-in-screenshots/blob/main/examples/pr-screenshot-redaction-check.yml).
@@ -336,4 +336,4 @@ Built for SaaS product managers, customer-onboarding and help-center teams, indi
 - **Step-by-Step Customer Onboarding Guide Maker (Mac + Chrome/Firefox/Edge):** https://snapapp.im/step-by-step-guide-maker-mac
 - **Adobe Express & Canva Add-ons:** https://snapapp.im/adobe-express and https://snapapp.im/canva
 - **Open 2027 Launch & Onboarding TCO Dataset (CC-BY-4.0, Scribe / Tango / Loom / CleanShot X / Snagit vs SnapApp):** https://doi.org/10.5281/zenodo.25653956
-- **Instant Self-Serve Stripe Mac & Team Licensing:** Solo Pro Lifetime (`$9.99` Year-End with `SNAPAPPYE26` through Dec 31, normally `$19.99` once at https://snapapp.im/pricing#buy) and Mac Team packs (`$149` for 5 Macs, `$249` for 10 Macs, `$299` Unlimited Org once at https://snapapp.im/teams) with automatic Stripe VAT/EIN invoicing.
+- **Instant Self-Serve Stripe Mac & Team Licensing:** Solo Pro Lifetime (`$9.99` Year-End with `SNAPAPPYE26` through Dec 31, normally `$19.99` once at https://snapapp.im/pricing#buy) and Mac Team packs (`$79` for 5 Macs, `$139` for 10 Macs, `$299` Unlimited Org once at https://snapapp.im/teams) with automatic Stripe VAT/EIN invoicing.
