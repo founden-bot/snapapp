@@ -147,6 +147,15 @@ Several snips become one finished how-to, made on your Mac and uploaded nowhere:
 
 Up to 3 steps are free; SnapApp Pro makes guides of any length. [How it works, with a sample PDF](https://snapapp.im/step-by-step-guide-maker-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)
 
+## Four more Mac apps, unlocked by the same Pro
+
+Each does one job, works in full before you pay anything, and is unlocked by the same one payment for SnapApp Pro as SnapApp itself. Signed and notarized by Apple, for Apple silicon and Intel.
+
+- **[SnapApp Translate](https://snapapp.im/translate-screen-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)**: Drag over words in a game, a video, a picture or any app and read them in your language, on your Mac. The first 15 translations are free. macOS 15 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/translate-v1.0/SnapApp-Translate-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-translate`
+- **[SnapApp Draw](https://snapapp.im/draw-on-screen-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)**: Draw over slides, websites and video calls while you present: pen, arrows, numbered steps, a spotlight, a whiteboard. The first 10 times you draw are free. macOS 14 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/draw-v1.0/SnapApp-Draw-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-draw`
+- **[SnapApp Resize](https://snapapp.im/resize-images-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)**: Resize, convert (JPG, PNG, HEIC) and watermark a whole folder of pictures at once; the originals stay as they are. The first 3 batches are free. macOS 14 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/resize-v1.0/SnapApp-Resize-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-resize`
+- **[SnapApp Paint](https://snapapp.im/paint-for-mac?utm_source=github&utm_medium=readme&utm_campaign=repo)**: An empty canvas with a pencil, brushes, a paint bucket, text and 21 shapes, for people who miss Paint on a Mac. The first 3 pictures are free. macOS 14 or later. [Download](https://github.com/founden-bot/snapapp/releases/download/paint-v1.0/SnapApp-Paint-1.0.dmg) or `brew install --cask founden-bot/tap/snapapp-paint`
+
 ## Coming from Windows
 
 | On Windows | On a Mac, built in | In SnapApp |
