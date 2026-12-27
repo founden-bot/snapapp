@@ -34,7 +34,7 @@ With SnapApp Markup:
 
 - **10 marked-up images per month are free** with every tool unlocked and zero watermark.
 - Optional **SnapApp Pro** ($1.99/mo, $9.99/yr, or one-time Lifetime) unlocks unlimited images inside VS Code plus the SnapApp Mac app, Windows apps, Obsidian, Webflow, Framer, Adobe Express, Canva, and browser extensions.
-- **Team packs:** Equip 5 seats for $149 once or unlimited seats for $299 once at [snapapp.im/teams](https://snapapp.im/teams).
+- **Team packs:** Equip 5 seats for $79 once or unlimited seats for $299 once at [snapapp.im/teams](https://snapapp.im/teams).
 - **Privacy:** Zero images, filenames, or code are ever uploaded. The only optional network request checks your local anonymous device ID against `https://snapapp.im/api/vscode/account` for Pro status, and the editor works fully offline if disconnected.
 
 ## Embed this exact editor in your own web app
