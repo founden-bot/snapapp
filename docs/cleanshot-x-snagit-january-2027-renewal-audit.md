@@ -10,7 +10,7 @@ Full editorial guide: **[https://snapapp.im/blog/cleanshot-x-snagit-january-2027
 
 | Tool | Pricing Model (checked Dec 25, 2026) | 1 Mac (3 yrs) | 5 Macs (3 yrs) | 15 Macs (3 yrs) | Cloud Uploads |
 | --- | --- | --- | --- | --- | --- |
-| **SnapApp Pro** | Free core; Pro Lifetime **$19.99 once** ($9.99 with `SNAPAPPYE26` through Dec 31); **5-Seat Team $149 once**; **Unlimited Org $299 once** | **$9.99 - $19.99** | **$149 once** | **$299 once** | **Zero (100% local)** |
+| **SnapApp Pro** | Free core; Pro Lifetime **$19.99 once** ($9.99 with `SNAPAPPYE26` through Dec 31); **5-Seat Team $79 once**; **Unlimited Org $299 once** | **$9.99 - $19.99** | **$79 once** | **$299 once** | **Zero (100% local)** |
 | **CleanShot X Basic + Updates** | $35 once + $19/yr optional update renewal | $73 | $365 | $1,095 | Optional (1 GB Cloud) |
 | **CleanShot X Cloud Pro** | $10/user/mo billed annually ($120/seat/yr) | $360 | $1,800 | $5,400 | Unlimited Cloud |
 | **TechSmith Snagit Individual** | $39/user/yr annual subscription (no perpetual option) | $117 | $585 | $1,755 | Optional Screencast |
@@ -32,7 +32,7 @@ Direct Apple-notarized DMG: [https://snapapp.im/download](https://snapapp.im/dow
 ## Direct Zero-Signup Stripe Checkout (Automatic VAT/EIN PDF Invoice)
 
 - **Solo Pro Lifetime** (personal Macs, all updates forever): [https://snapapp.im/pricing#buy](https://snapapp.im/pricing#buy)
-- **5-Seat Team ($149 once) & Unlimited Org ($299 once)**: [https://snapapp.im/teams](https://snapapp.im/teams)
+- **5-Seat Team ($79 once) & Unlimited Org ($299 once)**: [https://snapapp.im/teams](https://snapapp.im/teams)
 - **CleanShot X comparison**: [https://snapapp.im/cleanshot-x-alternative](https://snapapp.im/cleanshot-x-alternative)
 - **Snagit comparison**: [https://snapapp.im/snagit-alternative-mac](https://snapapp.im/snagit-alternative-mac)
 - **Local Screenshot & PDF Redaction Leak Inspector**: [https://snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check)
