@@ -348,3 +348,12 @@ Built for SaaS product managers, customer-onboarding and help-center teams, indi
 - **Adobe Express & Canva Add-ons:** https://snapapp.im/adobe-express and https://snapapp.im/canva
 - **Open 2027 Launch & Onboarding TCO Dataset (CC-BY-4.0, Scribe / Tango / Loom / CleanShot X / Snagit vs SnapApp):** https://doi.org/10.5281/zenodo.25653956
 - **Instant Self-Serve Stripe Mac & Team Licensing:** Solo Pro Lifetime (`$9.99` Year-End with `SNAPAPPYE26` through Dec 31, normally `$19.99` once at https://snapapp.im/pricing#buy) and Mac Team packs (`$79` for 5 Macs, `$139` for 10 Macs, `$299` Unlimited Org once at https://snapapp.im/teams) with automatic Stripe VAT/EIN invoicing.
+
+## Zero-Upload Legacy Document & Database Openers (Browser + Mac/iPhone/iPad)
+
+Open proprietary Microsoft and WordPerfect files locally inside your browser tab with nothing uploaded to any server (included in one [SnapApp Pro Lifetime license](https://snapapp.im/pricing#buy)):
+
+- **Microsoft Access (`.mdb`, `.accdb`, `.mde`, `.accde`)**: [snapapp.im/open-mdb-file](https://snapapp.im/open-mdb-file) (52 real Access 97-2019 files tested, 0 errors, 142,231 rows read; export multi-sheet Excel `.xlsx`, CSV, SQLite/PostgreSQL `.sql`, JSON, or PDF: [52-file benchmark](https://snapapp.im/blog/open-mdb-accdb-files-without-access))
+- **Microsoft Visio (`.vsd`, `.vsdx`, `.vdx`, `.vsdm`)**: [snapapp.im/open-vsd-file](https://snapapp.im/open-vsd-file) (46 real diagrams tested; export searchable PDF, SVG, PNG, or editable PowerPoint `.pptx`: [46-file benchmark](https://snapapp.im/blog/open-vsd-vsdx-files-without-visio))
+- **WordPerfect (`.wpd`, `.wp`) & Microsoft Works (`.wps`, `.wri`)**: [snapapp.im/open-wpd-file](https://snapapp.im/open-wpd-file) (42 real legal/archive files tested in WebAssembly `libwpd`/`libwps`/`libwpg`; export searchable vector PDF or editable Word `.docx`: [42-file benchmark](https://snapapp.im/blog/open-wpd-wps-files-without-wordperfect))
+- **Microsoft Publisher (`.pub`, retired Oct 2026)**: [snapapp.im/open-pub-file](https://snapapp.im/open-pub-file) (51 real files benchmarked against LibreOffice 26.8; export PDF, PNG, or editable PowerPoint `.pptx`: [51-file benchmark](https://snapapp.im/blog/open-pub-file-without-publisher-tested))
