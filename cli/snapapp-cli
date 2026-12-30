@@ -3,7 +3,7 @@
 # License: MIT
 set -euo pipefail
 
-VERSION="1.0.0"
+VERSION="1.1.0"
 
 find_snapapp() {
   local query="kMDItemCFBundleIdentifier == 'im.snapapp.mac' || kMDItemCFBundleIdentifier == 'co.founden.nativesnippingtool' || kMDItemCFBundleIdentifier == 'im.snapapp.mac-setapp'"
@@ -33,15 +33,17 @@ require_snapapp() {
 
 usage() {
   cat <<'HELP'
-snapapp-cli 1.0.0 - Native macOS CLI for SnapApp (https://snapapp.im/)
+snapapp-cli 1.1.0 - Native macOS CLI for SnapApp (https://snapapp.im/)
 
 Usage:
   snapapp-cli capture          Freeze the screen and drag to capture an area
+  snapapp-cli scroll           Start a scrolling screenshot capture (v0.3.45+)
+  snapapp-cli guide            Start a numbered step-by-step guide (v0.3.42+)
   snapapp-cli clipboard        Open the current clipboard image in SnapApp
   snapapp-cli latest           Open the latest macOS screenshot in SnapApp
   snapapp-cli open [file...]   Open one or more image files (or the Open panel)
   snapapp-cli settings         Open SnapApp Settings
-  snapapp-cli doctor           Verify SnapApp installation and architecture
+  snapapp-cli doctor           Verify SnapApp install, Apple notarization, and URL scheme
   snapapp-cli version          Print CLI version
 
 Install SnapApp via Homebrew:
@@ -56,6 +58,14 @@ case "$cmd" in
   capture|snip)
     app=$(require_snapapp)
     open -g -a "$app" "snapapp://capture"
+    ;;
+  scroll|scrolling|scrolling-screenshot)
+    app=$(require_snapapp)
+    open -g -a "$app" "snapapp://scroll"
+    ;;
+  guide|steps|step-guide)
+    app=$(require_snapapp)
+    open -g -a "$app" "snapapp://guide"
     ;;
   clipboard|clip)
     app=$(require_snapapp)
@@ -110,7 +120,19 @@ case "$cmd" in
     if app=$(find_snapapp); then
       echo "Installed: $app"
       defaults read "$app/Contents/Info.plist" CFBundleShortVersionString 2>/dev/null | sed 's/^/Version:   /' || true
+      defaults read "$app/Contents/Info.plist" CFBundleVersion 2>/dev/null | sed 's/^/Build:     /' || true
       lipo -archs "$app/Contents/MacOS/SnapApp" 2>/dev/null | sed 's/^/Archs:     /' || true
+      if codesign --verify --deep --strict "$app" >/dev/null 2>&1; then
+        echo "Signature: valid (Developer ID)"
+      else
+        echo "Signature: unverified"
+      fi
+      if spctl --assess --type execute "$app" >/dev/null 2>&1; then
+        echo "Gatekeeper: accepted (Apple notarized)"
+      else
+        echo "Gatekeeper: not assessed"
+      fi
+      echo "Schemes:   snapapp://capture, snapapp://scroll, snapapp://guide, snapapp://open"
     else
       echo "Installed: no (run: brew tap founden-bot/tap && brew install --cask snapapp)"
       exit 1
