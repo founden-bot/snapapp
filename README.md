@@ -381,3 +381,9 @@ All 25 browser file openers at [snapapp.im/tools](https://snapapp.im/tools) run 
 - **3D STL, GPX/KML Tracks, ODT, XPS, P7M & Outlook OLM**: [snapapp.im/open-stl-file](https://snapapp.im/open-stl-file), [snapapp.im/open-gpx-file](https://snapapp.im/open-gpx-file), [snapapp.im/open-odt-file](https://snapapp.im/open-odt-file), [snapapp.im/open-xps-file](https://snapapp.im/open-xps-file), [snapapp.im/open-p7m-file](https://snapapp.im/open-p7m-file), [snapapp.im/open-olm-file](https://snapapp.im/open-olm-file)
 
 **SnapApp Pro Lifetime** unlocks unlimited exports across all 25 zero-upload browser openers plus the direct Mac and Windows desktop apps with one payment (no subscription): [snapapp.im/pricing](https://snapapp.im/pricing)
+
+## Partners, Newsletters, Perk Bundles & Affiliates (30% Commission)
+
+- **Jan 1-15, 2027 New Year Offer:** Code `SNAPAPP2027` takes 35% off SnapApp Pro Lifetime (**$12.99** one-time, regular $19.99) at [snapapp.im/pricing](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=jan2027); `SNAPAPP2027TEAM` takes 35% off 5-seat ($51.35), 10-seat ($90.35), and Unlimited Agency ($194.35) Mac packs at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=jan2027).
+- **30% Creator & Newsletter Affiliate Program:** Instant self-serve trackable link (`/r/<code>`, 60-day cookie, monthly PayPal/bank payout from $25) covering SnapApp Pro, Mac Team Packs, Store Pictures ($19/$49), and Annotate SDK ($199/$499/$1,490) at [snapapp.im/creators](https://snapapp.im/creators?utm_source=github&utm_medium=readme&utm_campaign=snapapp-partner).
+- **Startup Perks & Co-Distribution:** Want a dedicated co-branded deal page (`snapapp.im/deal/<venue>`) or bundle codes for your newsletter, Mac community, or startup perk catalog? Reach us at `hello@snapapp.im`.
