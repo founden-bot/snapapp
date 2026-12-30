@@ -53,10 +53,62 @@ function detectKind(bytes, fileName) {
   return "unknown";
 }
 
+const EXIF_TAG_NAMES = {
+  0x010f: "Make", 0x0110: "Model", 0x0112: "Orientation", 0x011a: "XResolution",
+  0x011b: "YResolution", 0x0128: "ResolutionUnit", 0x0131: "Software", 0x0132: "DateTime",
+  0x013b: "Artist", 0x8298: "Copyright", 0x8769: "ExifIFDPointer", 0x8825: "GPSInfoIFDPointer",
+  0x9000: "ExifVersion", 0x9003: "DateTimeOriginal", 0x9004: "DateTimeDigitized",
+  0x9286: "UserComment", 0xa001: "ColorSpace", 0xa002: "PixelXDimension", 0xa003: "PixelYDimension",
+  0xa430: "CameraOwnerName", 0xa431: "BodySerialNumber",
+};
+const BENIGN_DIMENSION_EXIF_TAGS = new Set([
+  "ExifIFDPointer", "PixelXDimension", "PixelYDimension", "Orientation",
+  "XResolution", "YResolution", "ResolutionUnit", "ColorSpace",
+]);
+
+function parseTiffExifBlock(data) {
+  const fallback = { valid: false, hasGps: false, dimensionOnly: false, privacySamples: [] };
+  if (data.length < 8) return fallback;
+  const le = data[0] === 0x49 && data[1] === 0x49;
+  const be = data[0] === 0x4d && data[1] === 0x4d;
+  if (!le && !be) return fallback;
+  const u16 = (o) => (le ? data[o] | (data[o + 1] << 8) : (data[o] << 8) | data[o + 1]);
+  const u32 = (o) => (le ? data[o] | (data[o + 1] << 8) | (data[o + 2] << 16) | (data[o + 3] << 24) : (data[o] << 24) | (data[o + 1] << 16) | (data[o + 2] << 8) | data[o + 3]) >>> 0;
+  if (u16(2) !== 42) return fallback;
+  const sizes = { 1: 1, 2: 1, 3: 2, 4: 4, 5: 8, 7: 1, 9: 4, 10: 8 };
+  const privacySamples = [];
+  let hasGps = false, totalTags = 0;
+  const readIfd = (offset, ns) => {
+    if (offset < 8 || offset + 2 > data.length) return;
+    const count = Math.min(u16(offset), 128);
+    let pos = offset + 2;
+    for (let i = 0; i < count; i++) {
+      if (pos + 12 > data.length) break;
+      const tagId = u16(pos), dtype = u16(pos + 2), dcount = u32(pos + 4), valPos = pos + 8;
+      pos += 12; totalTags++;
+      const byteLen = (sizes[dtype] ?? 1) * dcount;
+      const slice = byteLen <= 4 ? data.subarray(valPos, Math.min(valPos + byteLen, data.length)) : (() => { const off = u32(valPos); return off + byteLen <= data.length ? data.subarray(off, off + byteLen) : new Uint8Array(0); })();
+      const name = ns === "GPS" ? `GPS_0x${tagId.toString(16).padStart(4, "0")}` : (EXIF_TAG_NAMES[tagId] ?? `Tag_0x${tagId.toString(16).padStart(4, "0")}`);
+      if (ns === "IFD0" && tagId === 0x8769 && slice.length === 4) { readIfd(u32(valPos), "ExifIFD"); continue; }
+      if (ns === "IFD0" && tagId === 0x8825 && slice.length === 4) { hasGps = true; privacySamples.push("GPSInfo metadata block present"); readIfd(u32(valPos), "GPS"); continue; }
+      if (ns === "GPS") { hasGps = true; continue; }
+      if (!BENIGN_DIMENSION_EXIF_TAGS.has(name)) {
+        const valStr = dtype === 2 ? cleanSnippet(ascii(slice, 0, slice.length).replace(/\0+$/g, ""), 100) : "";
+        privacySamples.push(valStr ? `${name}: ${valStr}` : name);
+      }
+    }
+  };
+  readIfd(u32(4), "IFD0");
+  return { valid: totalTags > 0, hasGps, dimensionOnly: totalTags > 0 && !hasGps && privacySamples.length === 0, privacySamples };
+}
+
 function inspectPng(bytes) {
   const findings = [];
   const textEntries = [];
   let exifBytes = 0;
+  let exifHasGps = false;
+  let exifDimensionOnly = true;
+  const exifPrivacySamples = [];
   let iccpName = null;
   let timeFound = false;
   let iendEnd = -1;
@@ -84,6 +136,10 @@ function inspectPng(bytes) {
       textEntries.push(`${nul > 0 ? cleanSnippet(ascii(slice, 0, nul), 40) : "zTXt"} (compressed, ${len} bytes)`);
     } else if (type === "eXIf") {
       exifBytes += len;
+      const parsed = parseTiffExifBlock(bytes.subarray(dataStart, dataEnd));
+      if (!parsed.valid || !parsed.dimensionOnly) exifDimensionOnly = false;
+      if (parsed.hasGps) exifHasGps = true;
+      for (const s of parsed.privacySamples) if (!exifPrivacySamples.includes(s)) exifPrivacySamples.push(s);
     } else if (type === "iCCP") {
       const slice = bytes.subarray(dataStart, Math.min(dataEnd, dataStart + 80));
       const nul = slice.indexOf(0);
@@ -114,8 +170,12 @@ function inspectPng(bytes) {
       samples: textEntries.slice(0, 6),
     });
   }
-  if (exifBytes > 0) {
-    findings.push({ id: "png-exif", severity: "medium", title: `Embedded PNG EXIF block (${exifBytes} bytes)` });
+  if (exifBytes > 0 && !exifDimensionOnly) {
+    if (exifHasGps) {
+      findings.push({ id: "png-exif-gps", severity: "high", title: `Embedded PNG EXIF with GPS metadata (${exifBytes} bytes)`, samples: exifPrivacySamples.slice(0, 6) });
+    } else {
+      findings.push({ id: "png-exif", severity: "medium", title: `Embedded PNG EXIF metadata (${exifBytes} bytes)`, samples: exifPrivacySamples.slice(0, 6) });
+    }
   }
   if (iccpName) {
     findings.push({ id: "png-iccp", severity: "info", title: `Embedded ICC color profile (${iccpName})` });
