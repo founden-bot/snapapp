@@ -16,6 +16,7 @@
   <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy">SnapApp Pro (50% off through Dec 31)</a> ·
   <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=yearend26">Team licence ($39.50 for 5 until Dec 31, $79 regular)</a> ·
   <a href="https://snapapp.im/docs-screenshots?utm_source=github&utm_medium=readme&utm_campaign=repo">Try in browser (zero upload)</a> ·
+  <a href="https://snapapp.im/pr-bug-screenshots?utm_source=github&utm_medium=readme&utm_campaign=bug-report">Visual bug reports</a> (<a href="https://snapapp.im/s/demo-bug-report?utm_source=github&utm_medium=readme&utm_campaign=bug-report">live teammate view</a>, <a href="docs/visual-bug-reports.md">guide</a>) ·
   <a href="https://snapapp.im/annotate?utm_source=github&utm_medium=readme&utm_campaign=repo">Annotate JS SDK ($199 once)</a> ·
   <a href="https://snapapp.itch.io/snapapp-pro-mac">Pro Lifetime on itch.io ($9.99)</a>
 </p>
