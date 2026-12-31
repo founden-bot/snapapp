@@ -1,0 +1,26 @@
+{
+  "name": "snapapp-store-pictures",
+  "displayName": "SnapApp Store Pictures",
+  "version": "2.0.0",
+  "description": "Automate App Store (April 2027 iPhone Duo) and Google Play screenshots in up to 80 languages locally via CLI, Fastlane, or GitHub Actions.",
+  "author": {
+    "name": "SnapApp",
+    "email": "hello@snapapp.im"
+  },
+  "homepage": "https://snapapp.im/app-store-screenshots",
+  "repository": "https://github.com/founden-bot/snapapp",
+  "license": "MIT",
+  "keywords": [
+    "app-store",
+    "google-play",
+    "screenshots",
+    "fastlane",
+    "ios",
+    "android",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "../../assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
