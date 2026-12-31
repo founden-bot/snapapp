@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snapapp-annotate": {
+      "type": "http",
+      "url": "https://snapapp.im/api/mcp/annotate"
+    }
+  }
+}
