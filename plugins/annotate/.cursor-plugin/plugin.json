@@ -1,0 +1,27 @@
+{
+  "name": "snapapp-annotate",
+  "displayName": "SnapApp Annotate SDK",
+  "version": "2.0.0",
+  "description": "Generate strict-CSP, zero-dependency 26 KB image annotation and irreversible PII redaction components for React, Next.js, Vue, Svelte, Angular, React Native, shadcn/ui, Django, Rails, Blazor, and Laravel.",
+  "author": {
+    "name": "SnapApp",
+    "email": "hello@snapapp.im"
+  },
+  "homepage": "https://snapapp.im/annotate",
+  "repository": "https://github.com/founden-bot/snapapp",
+  "license": "MIT",
+  "keywords": [
+    "image-editor",
+    "annotation",
+    "redaction",
+    "react",
+    "nextjs",
+    "shadcn",
+    "sdk",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "../../assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
