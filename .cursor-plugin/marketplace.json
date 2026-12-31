@@ -1,0 +1,27 @@
+{
+  "name": "snapapp",
+  "owner": {
+    "name": "SnapApp",
+    "email": "hello@snapapp.im"
+  },
+  "metadata": {
+    "description": "SnapApp: hosted visual bug reports, secret redaction, embeddable image annotation SDK, and App Store/Google Play screenshot automation for Cursor and Grok Bot."
+  },
+  "plugins": [
+    {
+      "name": "snapapp",
+      "source": "./",
+      "description": "Full SnapApp OAuth 2.1 MCP server: hosted visual bug-report links (/s/...), Jira/Linear/GitHub templates, Annotate SDK generator, Store Pictures planner, renewal audits, and instant Pro checkout."
+    },
+    {
+      "name": "snapapp-store-pictures",
+      "source": "./plugins/store-pictures",
+      "description": "Generate April 2027 iPhone Duo and Google Play screenshot plans across 80 languages, local CLI configs, and GitHub Actions / Fastlane workflows."
+    },
+    {
+      "name": "snapapp-annotate",
+      "source": "./plugins/annotate",
+      "description": "Drop-in 26 KB zero-dependency image annotation and irreversible PII redaction SDK snippets for React, Next.js, Vue, Svelte, Angular, React Native, shadcn/ui, Django, Rails, Blazor, and Laravel."
+    }
+  ]
+}
