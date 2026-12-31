@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snapapp": {
+      "type": "http",
+      "url": "https://snapapp.im/api/mcp/connect"
+    }
+  }
+}
