@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snapapp-store-pictures": {
+      "type": "http",
+      "url": "https://snapapp.im/api/mcp/store-pictures"
+    }
+  }
+}
