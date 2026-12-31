@@ -1,0 +1,30 @@
+{
+  "name": "snapapp",
+  "displayName": "SnapApp",
+  "version": "2.0.0",
+  "description": "Create hosted visual bug-report links (/s/...), generate Jira/Linear/Notion/GitHub screenshot templates, configure SnapApp Annotate SDK and Store Pictures CLI/CI, audit Mac screenshot renewals, and manage Pro licenses via SnapApp's OAuth 2.1 remote MCP server.",
+  "author": {
+    "name": "SnapApp",
+    "email": "hello@snapapp.im"
+  },
+  "homepage": "https://snapapp.im/mcp",
+  "repository": "https://github.com/founden-bot/snapapp",
+  "license": "MIT",
+  "keywords": [
+    "screenshots",
+    "bug-reports",
+    "annotation",
+    "redaction",
+    "pii",
+    "app-store-screenshots",
+    "mac",
+    "qa",
+    "sop",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
