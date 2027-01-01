@@ -1,0 +1,55 @@
+{
+  "benchmark": "offline-pdf-redaction-benchmark",
+  "measured_at": "2027-01-02",
+  "total_pii_fixtures_tested": 9,
+  "results": [
+    {
+      "fixture": "overlay-black-box.pdf (Preview Shape / pdf-lib drawRectangle)",
+      "bytes": 1450,
+      "surviving_text_operators": 9,
+      "surviving_font_objects": 2,
+      "surviving_annotations": 1,
+      "surviving_info_metadata_keys": 3,
+      "xmp_metadata_present": true,
+      "leaked_pii_count": 9,
+      "leaked_pii_fields": [
+        "US_SSN",
+        "US_EIN",
+        "HIPAA_MRN",
+        "MEDICARE_MBI",
+        "DE_STEUER_ID",
+        "FR_NIR",
+        "ES_DNI",
+        "IT_CODICE_FISCALE",
+        "JP_MY_NUMBER"
+      ],
+      "zero_leak_pass": false
+    },
+    {
+      "fixture": "partial-redact-meta.pdf (Manual Box + Unstripped Metadata)",
+      "bytes": 1082,
+      "surviving_text_operators": 1,
+      "surviving_font_objects": 2,
+      "surviving_annotations": 0,
+      "surviving_info_metadata_keys": 3,
+      "xmp_metadata_present": true,
+      "leaked_pii_count": 1,
+      "leaked_pii_fields": [
+        "US_SSN"
+      ],
+      "zero_leak_pass": false
+    },
+    {
+      "fixture": "flattened-zero-leak.pdf (SnapApp Destructive Offline Flattening)",
+      "bytes": 708,
+      "surviving_text_operators": 0,
+      "surviving_font_objects": 0,
+      "surviving_annotations": 0,
+      "surviving_info_metadata_keys": 0,
+      "xmp_metadata_present": false,
+      "leaked_pii_count": 0,
+      "leaked_pii_fields": [],
+      "zero_leak_pass": true
+    }
+  ]
+}
