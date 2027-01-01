@@ -13,8 +13,9 @@
   <a href="https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github">Mac App Store</a> ·
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
   <a href="https://snapapp.im/?utm_source=github&utm_medium=readme&utm_campaign=repo">Website</a> ·
-  <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy">SnapApp Pro (50% off through Dec 31)</a> ·
-  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=yearend26">Team licence ($39.50 for 5 until Dec 31, $79 regular)</a> ·
+  <a href="https://snapapp.im/redact-pdf-offline?utm_source=github&utm_medium=readme&utm_campaign=pdf2027">Offline PDF Redactor (0 uploads)</a> ·
+  <a href="https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=newyear27#buy">SnapApp Pro ($12.99 once w/ SNAPAPP2027 through Jan 15)</a> ·
+  <a href="https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=newyear27">Team licence ($51.35 for 5 through Jan 15, $79 regular)</a> ·
   <a href="https://snapapp.im/docs-screenshots?utm_source=github&utm_medium=readme&utm_campaign=repo">Try in browser (zero upload)</a> ·
   <a href="https://snapapp.im/pr-bug-screenshots?utm_source=github&utm_medium=readme&utm_campaign=bug-report">Visual bug reports</a> (<a href="https://snapapp.im/s/demo-bug-report?utm_source=github&utm_medium=readme&utm_campaign=bug-report">live teammate view</a>, <a href="docs/visual-bug-reports.md">guide</a>) ·
   <a href="https://snapapp.im/annotate?utm_source=github&utm_medium=readme&utm_campaign=repo">Annotate JS SDK ($199 once)</a> ·
@@ -43,13 +44,25 @@ Preparing January 2027 SOC 2, ISO 27001, HIPAA, GDPR, or financial-close audits,
 - **Open-Source CLI Audit Scanner:** [tools/redaction-leak-check](https://github.com/founden-bot/snapapp/tree/main/tools/redaction-leak-check) + [browser inspector](https://snapapp.im/tools/redaction-leak-check?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027) (catches PDF black boxes over live text, Acropalypse trailing bytes, and EXIF/tEXt metadata locally)
 - **One-Time Team Licensing (Zero 2027 Renewals):** 5-Seat Team **$79 once** or Unlimited Org **$299 once** with instant Stripe VAT/EIN tax invoice at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=compliance-2027)
 
+## Permanent Offline PDF Redactor (Zero Uploads, Adobe Acrobat Pro Alternative)
+
+Redact **2027 W-2, 1099, K-1, bank statements, legal discovery exhibits, HR records, and HIPAA patient PDFs** 100% locally inside your browser with zero server uploads:
+
+- **Offline PDF Redactor Workspace (free up to 3 pages):** [snapapp.im/tools/redact-pdf](https://snapapp.im/tools/redact-pdf?utm_source=github&utm_medium=readme&utm_campaign=pdf2027)
+- **Compare vs Adobe Acrobat Pro ($239.88/yr) & Cloud PDF Sites:** [snapapp.im/redact-pdf-offline](https://snapapp.im/redact-pdf-offline?utm_source=github&utm_medium=readme&utm_campaign=pdf2027)
+- **Does Mac Preview Truly Redact PDFs? (January 2027 Byte-Level Test):** [snapapp.im/blog/does-mac-preview-truly-redact-pdfs-tested-2027](https://snapapp.im/blog/does-mac-preview-truly-redact-pdfs-tested-2027?utm_source=github&utm_medium=readme&utm_campaign=pdf2027)
+- **Tax, Legal & HIPAA Playbooks (January 2027):** [snapapp.im/blog/redact-w2-1099-hipaa-pdfs-offline-without-adobe-2027](https://snapapp.im/blog/redact-w2-1099-hipaa-pdfs-offline-without-adobe-2027?utm_source=github&utm_medium=readme&utm_campaign=pdf2027)
+- **Auto-Detected PII (US, EU & Japan):** US SSN, Employer EIN, ABA bank routing/account, IBAN, Luhn cards, Medical Record Numbers (MRNs), Medicare MBIs, DOBs, IPv4, API keys, salaries, bulk name lists, plus checksum-validated [German Steuer-ID](https://snapapp.im/de/pdf-schwaerzen-offline), [French NIR](https://snapapp.im/fr/biffer-pdf-hors-ligne), [Spanish DNI/NIE](https://snapapp.im/es/censurar-pdf-sin-conexion), [Italian Codice Fiscale](https://snapapp.im/it/oscurare-pdf-offline), and [Japanese My Number](https://snapapp.im/ja/pdf-kuro-nuri-offline).
+- **Verifiable 0-Leak Output:** Destructively flattens every page (0 surviving `/FlateDecode` text operators, 0 `/Author`/`/Creator`/XMP metadata) and exports a downloadable **SHA-256 Redaction Proof Certificate PDF**.
+- **One-Time Pro Unlock:** [SnapApp Pro Lifetime](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=pdf2027#buy) ($12.99 once with `SNAPAPP2027` through Jan 15, regular $19.99; 5-Seat Team $51.35 once on [/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=pdf2027)) unlocks unlimited pages, multi-PDF batch folder ZIP export, 300 DPI print export, Mac & Windows apps, and 25 offline file openers. Developers embedding PDF redaction in SaaS apps can install [`pdf-redaction-editor`](https://snapapp.im/annotate/pdf?utm_source=github&utm_medium=readme&utm_campaign=pdf2027) (npm, PyPI, RubyGems).
+
 ## PR & Bug-Report Screenshots (Irreversible Redaction for GitHub, Linear & Jira)
 
 Ordinary blur and pixelation can often be read back programmatically (in our public test, 89 of 90 pixelated 16-digit numbers were recovered). SnapApp keeps engineering and QA screenshots strictly local on your Mac with zero cloud uploads:
 
 - **PR & Bug-Report Workflow (browser + Mac):** [snapapp.im/pr-bug-screenshots](https://snapapp.im/pr-bug-screenshots?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow) (solid irreversible redaction, painted-new mosaic, 1-2-3 steps, optional PR/issue context bar, and 1-click GitHub PR, Linear, or Jira Markdown)
 - **8-Program Blur Reconstruction Test:** [snapapp.im/tools/blur-test](https://snapapp.im/tools/blur-test?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow) · **PDF & PNG Leak Inspector:** [snapapp.im/tools/redaction-leak-check](https://snapapp.im/tools/redaction-leak-check?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
-- **Engineering Team Licensing (Pay Once, Stripe VAT/EIN Invoice):** Solo Pro Lifetime **$9.99 once** (code `SNAPAPPYE26` through Dec 31, reg. $19.99) · **5-Seat Team $79 once** · **Unlimited Org $299 once** at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
+- **Engineering Team Licensing (Pay Once, Stripe VAT/EIN Invoice):** Solo Pro Lifetime **$12.99 once** (code `SNAPAPP2027` through Jan 15, reg. $19.99) · **5-Seat Team $79 once** · **Unlimited Org $299 once** at [snapapp.im/teams](https://snapapp.im/teams?utm_source=github&utm_medium=readme&utm_campaign=pr-workflow)
 
 ## Annotate a Mac screenshot with Raycast
 
@@ -75,7 +88,7 @@ Just switched from Windows to a Mac? Built-in `Shift + Command + 5` handles basi
 | Scrolling screenshot of a long page or chat | No | **No** | **Yes**: free up to 3 screens long, any length with Pro |
 | Auto-numbered 1-2-3 steps | No | **No** | **Yes (Pro)**: click-to-place step badges |
 | Auto-archive off the Desktop | `Pictures\Screenshots` | Dumps timestamp PNGs on Desktop | **Yes (Free)**: auto-named in `Pictures/SnapApp` |
-| Pricing (all updates included) | Built into Windows | Built into macOS | **Free core** · Pro Lifetime **$9.99 once** w/ `SNAPAPPYE26` through Dec 31 (reg. $19.99) |
+| Pricing (all updates included) | Built into Windows | Built into macOS | **Free core** · Pro Lifetime **$12.99 once** w/ `SNAPAPP2027` through Jan 15 (reg. $19.99) |
 
 - **Interactive Windows-to-Mac shortcut translator & 5-minute setup checklist:** [snapapp.im/new-mac-setup-from-windows](https://snapapp.im/new-mac-setup-from-windows?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
 - **Full 12-feature Windows 11 Snipping Tool vs macOS Shift+Command+5 matrix:** [snapapp.im/windows-snipping-tool-vs-mac-screenshot](https://snapapp.im/windows-snipping-tool-vs-mac-screenshot?utm_source=github&utm_medium=readme&utm_campaign=new_mac_2026)
@@ -348,7 +361,7 @@ Built for SaaS product managers, customer-onboarding and help-center teams, indi
 - **Step-by-Step Customer Onboarding Guide Maker (Mac + Chrome/Firefox/Edge):** https://snapapp.im/step-by-step-guide-maker-mac
 - **Adobe Express & Canva Add-ons:** https://snapapp.im/adobe-express and https://snapapp.im/canva
 - **Open 2027 Launch & Onboarding TCO Dataset (CC-BY-4.0, Scribe / Tango / Loom / CleanShot X / Snagit vs SnapApp):** https://doi.org/10.5281/zenodo.25653956
-- **Instant Self-Serve Stripe Mac & Team Licensing:** Solo Pro Lifetime (`$9.99` Year-End with `SNAPAPPYE26` through Dec 31, normally `$19.99` once at https://snapapp.im/pricing#buy) and Mac Team packs (`$79` for 5 Macs, `$139` for 10 Macs, `$299` Unlimited Org once at https://snapapp.im/teams) with automatic Stripe VAT/EIN invoicing.
+- **Instant Self-Serve Stripe Mac & Team Licensing:** Solo Pro Lifetime (`$12.99` New Year Offer with `SNAPAPP2027` through Jan 15, normally `$19.99` once at https://snapapp.im/pricing#buy) and Mac Team packs (`$79` for 5 Macs, `$139` for 10 Macs, `$299` Unlimited Org once at https://snapapp.im/teams) with automatic Stripe VAT/EIN invoicing.
 
 ## Zero-Upload Legacy Document & Database Openers (Browser + Mac/iPhone/iPad)
 
