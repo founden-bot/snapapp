@@ -1,11 +1,15 @@
 # SnapApp v0.3.54 macOS Workflow Integrations
 
-Double-click workflow integrations for **Keyboard Maestro**, **Alfred 5**, **PopClip**, **Apple Shortcuts**, **Raycast**, and **BetterTouchTool** using SnapApp v0.3.54's native `snapapp://` URL scheme (`Sources/Automation.swift`).
+Double-click workflow integrations for **Keyboard Maestro**, **Alfred 5**, **PopClip**, **BetterTouchTool**, **AppleScript**, **Apple Shortcuts**, and **Raycast** using SnapApp v0.3.54's native `snapapp://` URL scheme (`Sources/Automation.swift`).
+
+Interactive visual proof (toggle exposed vs. reversible blur vs. SnapApp v0.3.54 irreversible solid redaction): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/macos-workflow-redaction-demo-2027.html
 
 ## Direct Downloads (Install in One Double-Click)
 - **Keyboard Maestro Macro Group (`.kmmacros`):** [Download SnapApp-v0.3.54-Workflows.kmmacros](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54-Workflows.kmmacros)
 - **Alfred 5 Workflow (`.alfredworkflow`):** [Download SnapApp-v0.3.54.alfredworkflow](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.alfredworkflow) (`snap`, `snapscroll`, `snapguide`, `snapopen`)
 - **PopClip Extension (`.popclipextz`):** [Download SnapAppRedact.popclipextz](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapAppRedact.popclipextz)
+- **BetterTouchTool Preset (`.bttpreset`):** [Download SnapApp-v0.3.54.bttpreset](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.bttpreset)
+- **AppleScript Quick Launcher (`.applescript`):** [Download SnapApp-Quick-Launcher.applescript](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-Quick-Launcher.applescript)
 
 ## Native `snapapp://` Actions (v0.3.54+)
 | Action | URL Scheme | What it starts |
@@ -20,7 +24,3 @@ Double-click workflow integrations for **Keyboard Maestro**, **Alfred 5**, **Pop
 - **Homebrew Cask:** `brew tap founden-bot/tap && brew install --cask snapapp`
 - **Pro Lifetime ($12.99 once through Jan 15, 2027 with `SNAPAPP2027`, 100% local, zero cloud uploads):** https://snapapp.im/pro
 - **Team Packs (5 Macs $51.35 / Unlimited $194.35, one-time):** https://snapapp.im/teams
-
-## Apple Shortcuts & BetterTouchTool
-- **Apple Shortcuts:** New Shortcut -> **Open URLs** -> `snapapp://capture` (or `snapapp://scroll`, `snapapp://guide`, `snapapp://open`) -> pin to Menu Bar or bind a global hotkey.
-- **BetterTouchTool:** Bind any Trackpad gesture, Stream Deck key, or shortcut to **Open URL** -> `snapapp://capture`.
