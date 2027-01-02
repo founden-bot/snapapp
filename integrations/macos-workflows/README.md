@@ -9,6 +9,7 @@ Interactive visual proof (toggle exposed vs. reversible blur vs. SnapApp v0.3.54
 - **Alfred 5 Workflow (`.alfredworkflow`):** [Download SnapApp-v0.3.54.alfredworkflow](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.alfredworkflow) (`snap`, `snapscroll`, `snapguide`, `snapopen`)
 - **PopClip Extension (`.popclipextz`):** [Download SnapAppRedact.popclipextz](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapAppRedact.popclipextz)
 - **BetterTouchTool Preset (`.bttpreset`):** [Download SnapApp-v0.3.54.bttpreset](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.bttpreset)
+- **Raycast Script Commands (`raycast-scripts/`):** [Browse 4 ready-to-add Raycast scripts (`snapapp-capture.sh`, `snapapp-scroll.sh`, `snapapp-guide.sh`, `snapapp-open.sh`)](https://github.com/founden-bot/snapapp/tree/main/integrations/macos-workflows/raycast-scripts)
 - **AppleScript Quick Launcher (`.applescript`):** [Download SnapApp-Quick-Launcher.applescript](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-Quick-Launcher.applescript)
 
 ## Native `snapapp://` Actions (v0.3.54+)
