@@ -42,7 +42,7 @@ brew install --cask founden-bot/tap/snapapp
 
 - Latest GitHub Release: https://github.com/founden-bot/snapapp/releases/tag/v0.3.54
 - Direct DMG: https://github.com/founden-bot/snapapp/releases/download/v0.3.54/SnapApp-0.3.54.dmg
-- QA & Bug-Report Workflow: https://snapapp.im/qa-screenshots-mac?utm_source=github&utm_medium=benchmark&utm_campaign=v0354
+- QA & Bug-Report Workflow: https://snapapp.im/pr-bug-screenshots?utm_source=github&utm_medium=benchmark&utm_campaign=v0354
 - Docs & Help-Center Workflow: https://snapapp.im/docs-screenshots?utm_source=github&utm_medium=benchmark&utm_campaign=v0354
 - Pricing & Team Lifetime Packs: https://snapapp.im/pricing?utm_source=github&utm_medium=benchmark&utm_campaign=v0354#buy
 
