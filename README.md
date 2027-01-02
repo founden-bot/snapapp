@@ -434,3 +434,13 @@ benchmarks/accounting-cpa-mac-screenshots-2027](benchmarks/accounting-cpa-mac-sc
 - **Pre-commit hook:** `.pre-commit-hooks.yaml` for Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, and Jira/Linear QA repos
 - **Reproducible 2027 Benchmark:** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/docs-screenshot-guard-2027.html
 - **Native Mac Offline Workflow:** Capture, permanently solid-redact, stamp `1-2-3` steps, and run offline Apple Vision OCR on macOS with zero cloud uploads at https://snapapp.im/docs-screenshots and https://snapapp.im/pr-bug-screenshots ($12.99 Pro Lifetime New Year Offer through Jan 15, 2027; $19.99 regular; 5-Mac Team Pack $51.35).
+
+
+## macOS Workflow Integrations (Keyboard Maestro, Alfred, PopClip, Apple Shortcuts)
+
+Trigger SnapApp v0.3.54's offline API-key/JWT/SSN redaction, scrolling capture, and 1-2-3 step guides from any Mac launcher via `snapapp://capture`, `snapapp://scroll`, `snapapp://guide`, and `snapapp://open`:
+
+- **Keyboard Maestro (`.kmmacros`):** [Download SnapApp-v0.3.54-Workflows.kmmacros](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54-Workflows.kmmacros)
+- **Alfred 5 (`.alfredworkflow`):** [Download SnapApp-v0.3.54.alfredworkflow](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.alfredworkflow)
+- **PopClip (`.popclipextz`):** [Download SnapAppRedact.popclipextz](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapAppRedact.popclipextz)
+- **Apple Shortcuts, Raycast & BetterTouchTool setup:** [integrations/macos-workflows/README.md](https://github.com/founden-bot/snapapp/tree/main/integrations/macos-workflows)
