@@ -252,7 +252,7 @@ More: [every Mac screenshot app compared](https://snapapp.im/mac-screenshot-apps
 
 Capturing, arrows, shapes, the pen, text and highlights are free for everyone, with no time limit and no watermark.
 
-SnapApp Pro adds blur and pixelate, redaction, copying text out of a snip (text recognition on your Mac), numbered steps, and scrolling screenshots and guides of any length: [plans and prices](https://snapapp.im/pricing?utm_source=github&utm_medium=readme&utm_campaign=yearend26#buy). Through December 31, 2026, the direct website edition is 50% off ($1 a month for the first year, $5 for the first year of yearly with a 14-day free trial, or $10 for Lifetime once, applied at checkout). People who used SnapApp before Pro existed keep every Pro tool free.
+SnapApp Pro adds blur and pixelate, automatic offline API-key/JWT/PII solid redaction, copying text out of a snip (Apple Vision OCR on your Mac), numbered steps, and scrolling screenshots and guides of any length: [get SnapApp Pro](https://snapapp.im/pro). Pro is $1.99/mo, $9.99/yr, or $19.99 one-time lifetime ($12.99 once through Jan 15, 2027 with code `SNAPAPP2027`), and team packs start at $51.35 for 5 Macs ($79 regular) with `SNAPAPP2027TEAM` at [snapapp.im/teams](https://snapapp.im/teams). People who used SnapApp before Pro existed keep every Pro tool free.
 
 ### Right after you copy
 
