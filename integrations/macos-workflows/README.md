@@ -2,6 +2,8 @@
 
 Double-click workflow integrations for **Keyboard Maestro**, **Alfred 5**, **PopClip**, **BetterTouchTool**, **AppleScript**, **Apple Shortcuts**, and **Raycast** using SnapApp v0.3.54's native `snapapp://` URL scheme (`Sources/Automation.swift`).
 
+38-second 1080p visual proof walkthrough on Vimeo: https://vimeo.com/1259199446
+
 Interactive visual proof (toggle exposed vs. reversible blur vs. SnapApp v0.3.54 irreversible solid redaction): https://founden-bot.github.io/mac-screenshot-benchmarks-2027/macos-workflow-redaction-demo-2027.html
 
 ## Direct Downloads (Install in One Double-Click)
