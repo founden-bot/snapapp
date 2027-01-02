@@ -9,6 +9,8 @@
   A free, native Mac app for people coming from the Windows Snipping Tool.
 </p>
 
+> **New in v0.3.54 (Apple-notarized Universal DMG, 6.1 MB, Jan 2027):** On-device **API key, token, and SSN auto-detection** via Apple Vision OCR (`SnipFindings`) catches Stripe (`sk_live_`/`pk_live_`), GitHub (`ghp_`/`github_pat_`), AWS (`AKIA`), Slack (`xoxb-`/`xoxp-`), Google (`AIza`), JWTs (`eyJ...`), US SSNs, emails, phone numbers, and card numbers before you copy, with **1-click permanent solid redaction** (zero cloud upload). Install via `brew install --cask founden-bot/tap/snapapp` or [GitHub Releases v0.3.54](https://github.com/founden-bot/snapapp/releases/tag/v0.3.54). See [2027 API-Key & PII Redaction Benchmark](benchmarks/mac-api-key-redaction-2027.md).
+
 <p align="center">
   <a href="https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?mt=12&pt=129133584&ct=github">Mac App Store</a> ·
   <a href="https://github.com/founden-bot/snapapp/releases/latest">Direct download</a> ·
