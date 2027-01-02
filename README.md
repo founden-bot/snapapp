@@ -444,3 +444,7 @@ Trigger SnapApp v0.3.54's offline API-key/JWT/SSN redaction, scrolling capture, 
 - **Alfred 5 (`.alfredworkflow`):** [Download SnapApp-v0.3.54.alfredworkflow](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.alfredworkflow)
 - **PopClip (`.popclipextz`):** [Download SnapAppRedact.popclipextz](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapAppRedact.popclipextz)
 - **Apple Shortcuts, Raycast & BetterTouchTool setup:** [integrations/macos-workflows/README.md](https://github.com/founden-bot/snapapp/tree/main/integrations/macos-workflows)
+- **BetterTouchTool (`.bttpreset`):** [Download SnapApp-v0.3.54.bttpreset](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-v0.3.54.bttpreset)
+- **Raycast Script Commands & AppleScript:** [raycast-scripts/](https://github.com/founden-bot/snapapp/tree/main/integrations/macos-workflows/raycast-scripts) | [SnapApp-Quick-Launcher.applescript](https://github.com/founden-bot/snapapp/raw/main/integrations/macos-workflows/SnapApp-Quick-Launcher.applescript)
+- **Agent Skill (`SKILL.md`):** [skills/mac-screenshot-redaction/SKILL.md](https://github.com/founden-bot/snapapp/tree/main/skills/mac-screenshot-redaction)
+- **Interactive Visual Redaction Proof & 38s 1080p Walkthrough:** [Interactive Demo](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/macos-workflow-redaction-demo-2027.html) | [Vimeo](https://vimeo.com/1259199446)
