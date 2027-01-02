@@ -1,0 +1,51 @@
+{
+  "BTTPresetCreatorNotes": "SnapApp v0.3.54 macOS Workflow Triggers (100% local offline API-key/JWT/SSN solid redaction, scrolling capture, 1-2-3 step guides). Download SnapApp: https://snapapp.im/download",
+  "BTTPresetInfoURL": "https://snapapp.im/download",
+  "BTTPresetName": "SnapApp v0.3.54 Offline Redaction & Capture",
+  "BTTPresetColor": "0.000000, 117.000000, 222.000000, 255.000000",
+  "BTTPresetUUID": "7C2F5A01-BTT1-0354-9C11-000000000001",
+  "BTTPresetContent": [
+    {
+      "BTTAppBundleIdentifier": "BT.G",
+      "BTTAppName": "Global",
+      "BTTTriggers": [
+        {
+          "BTTTriggerType": 643,
+          "BTTTriggerTypeDescription": "Named Trigger",
+          "BTTTriggerName": "SnapApp: Capture & Auto-Redact Secrets (Offline)",
+          "BTTPredefinedActionType": 59,
+          "BTTPredefinedActionName": "Open URL / Open URL With Selection",
+          "BTTOpenURL": "snapapp://capture",
+          "BTTEnabled2": 1
+        },
+        {
+          "BTTTriggerType": 643,
+          "BTTTriggerTypeDescription": "Named Trigger",
+          "BTTTriggerName": "SnapApp: Scrolling Screenshot",
+          "BTTPredefinedActionType": 59,
+          "BTTPredefinedActionName": "Open URL / Open URL With Selection",
+          "BTTOpenURL": "snapapp://scroll",
+          "BTTEnabled2": 1
+        },
+        {
+          "BTTTriggerType": 643,
+          "BTTTriggerTypeDescription": "Named Trigger",
+          "BTTTriggerName": "SnapApp: New 1-2-3 Step-by-Step Guide",
+          "BTTPredefinedActionType": 59,
+          "BTTPredefinedActionName": "Open URL / Open URL With Selection",
+          "BTTOpenURL": "snapapp://guide",
+          "BTTEnabled2": 1
+        },
+        {
+          "BTTTriggerType": 643,
+          "BTTTriggerTypeDescription": "Named Trigger",
+          "BTTTriggerName": "SnapApp: Open Existing Image for Solid Redaction",
+          "BTTPredefinedActionType": 59,
+          "BTTPredefinedActionName": "Open URL / Open URL With Selection",
+          "BTTOpenURL": "snapapp://open",
+          "BTTEnabled2": 1
+        }
+      ]
+    }
+  ]
+}
