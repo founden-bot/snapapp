@@ -17,10 +17,10 @@ In an empirical 150-image benchmark (`https://snapapp.im/blog/read-back-a-pixela
 - **Team Packs (5 Macs $51.35 / Unlimited $194.35, one-time):** https://snapapp.im/teams
 
 ## Native macOS Triggers (`snapapp://`)
-- `open "snapapp://capture"` — Snip any area; local Apple Vision OCR automatically spots Stripe, AWS, GitHub, Slack, and Google API keys, JWTs, emails, and US SSNs for 1-click solid blackout.
-- `open "snapapp://scroll"` — Capture a full scrolling web page, log, or chat thread as one PNG.
-- `open "snapapp://guide"` — Record a numbered 1-2-3 step-by-step guide for docs or customer support.
-- `open "snapapp://open"` — Open any local PNG/JPG for irreversible solid redaction without Screen Recording permission.
+- `open "snapapp://capture"`: Snip any area; local Apple Vision OCR automatically spots Stripe, AWS, GitHub, Slack, and Google API keys, JWTs, emails, and US SSNs for 1-click solid blackout.
+- `open "snapapp://scroll"`: Capture a full scrolling web page, log, or chat thread as one PNG.
+- `open "snapapp://guide"`: Record a numbered 1-2-3 step-by-step guide for docs or customer support.
+- `open "snapapp://open"`: Open any local PNG/JPG for irreversible solid redaction without Screen Recording permission.
 
 ## Ready-to-Import Launcher Bundles
 Keyboard Maestro (`.kmmacros`), Alfred 5 (`.alfredworkflow`), PopClip (`.popclipextz`), BetterTouchTool (`.bttpreset`), Raycast Script Commands, and AppleScript: https://github.com/founden-bot/snapapp/tree/main/integrations/macos-workflows
