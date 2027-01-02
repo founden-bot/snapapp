@@ -1,0 +1,6 @@
+#popclip
+name: SnapApp Capture & Redact
+identifier: im.snapapp.popclip.capture
+description: Trigger SnapApp offline screenshot capture and 1-click API-key/PII redaction on macOS.
+icon: symbol:viewfinder
+url: snapapp://capture
