@@ -25,4 +25,4 @@ All 25 browser openers at [snapapp.im/tools](https://snapapp.im/tools) run 100% 
 
 - **Zero server uploads**: Every parser operates exclusively on local `ArrayBuffer` memory in your browser tab.
 - **CSV formula-injection safety**: Untrusted cells starting with `=`, `+`, `-`, or `@` are neutralized on export.
-- **One-time Pro Lifetime license**: Viewing and basic exports are free across all 25 openers. One-time [SnapApp Pro Lifetime](https://snapapp.im/pricing) ($9.99 once until December 31, 2026; $19.99 regular) unlocks unlimited exports across all 25 browser openers plus the direct Mac and Windows desktop apps, with a 30-day full refund.
+- **One-time Pro Lifetime license**: Viewing and basic exports are free across all 25 openers. One-time [SnapApp Pro Lifetime](https://snapapp.im/pricing) ($12.99 once with `SNAPAPP2027` through January 15, 2027; $19.99 regular) unlocks unlimited exports across all 25 browser openers plus the direct Mac and Windows desktop apps, with a 30-day full refund.
