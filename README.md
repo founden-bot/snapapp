@@ -419,3 +419,6 @@ Built for penetration testing consultancies, AppSec teams, red teams, and bug bo
 - **Open-Source MIT CLI (`pentest-poc-redact`):** `npx -y pentest-poc-redact ./evidence/ --strip --out ./evidence-clean --format sysreptor` (npm: https://www.npmjs.com/package/pentest-poc-redact).
 - **2027 Empirical Benchmark:** 28/28 synthetic Burp Suite, Caido, and terminal secrets covered; 3/3 dirty PNG metadata/Acropalypse fixtures flagged; 0 findings on clean flattened export (https://snapapp.im/blog/pentest-screenshot-redaction-burp-exif-blur-tested-2027 | https://founden-bot.github.io/mac-screenshot-benchmarks-2027/pentest-screenshot-redaction-2027.html).
 - **One-Time Team Licensing:** 5 Macs $79 list, 10 Macs $139 list, Unlimited Org $299 list (instant Stripe VAT/EIN invoice, zero renewals): https://snapapp.im/teams
+
+## Accounting & Tax-Season Mac Redaction Benchmark (2027)
+- **Accounting, CPA & Bookkeeping Mac Privacy & 3-Year TCO Benchmark (Jan 2027):** [benchmarks/accounting-cpa-mac-screenshots-2027](benchmarks/accounting-cpa-mac-screenshots-2027/README.md) · Interactive QuickBooks/1099 redactor & 1-2-3 steps: [snapapp.im/accounting-screenshots-mac](https://snapapp.im/accounting-screenshots-mac)
