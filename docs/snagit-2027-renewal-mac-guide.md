@@ -11,7 +11,7 @@ TechSmith Snagit sells strictly as an annual subscription ($39/user/year Individ
 
 | Seats (macOS) | Snagit Subscription (3 yrs) | SnapApp One-Time License | 3-Year Savings |
 | --- | --- | --- | --- |
-| 1 Mac (Solo / Course Creator) | $117 ($39/yr Individual) | $19.99 once ($10 with `SNAPAPPYE26` through Dec 31) | Save $97 to $107 (83% to 91%) |
+| 1 Mac (Solo / Course Creator) | $117 ($39/yr Individual) | $19.99 once ($12.99 with `SNAPAPP2027` through Jan 15, 2027) | Save $97 to $104 (83% to 89%) |
 | 5 Macs (Presales / PMM Pod) | $720 ($48/seat/yr Business) | $79 once (5-Seat Team Lifetime) | Save $641 (89%) |
 | 15 Macs (Solutions & GTM) | $2,160 ($48/seat/yr Business) | $299 once (Unlimited Org Lifetime) | Save $1,861 (86%) |
 | 30 Macs (Org-Wide Rollout) | $4,320 ($48/seat/yr Business) | $299 once (Unlimited Org Lifetime) | Save $4,021 (93%) |
@@ -30,3 +30,7 @@ brew tap founden-bot/tap && brew install --cask snapapp
 ## Honest Trade-Off: When to Keep Snagit
 
 Keep Snagit on seats that record webcam-plus-screen videos, edit text inside static UI mockups, or rely on Camtasia bundles. SnapApp does not record video and does not host cloud share links. Moving non-video Mac seats to SnapApp removes recurring annual renewal bills immediately.
+
+
+---
+- **2027 Support-Docs, Help-Center & QA 7-Tool TCO Benchmark (CC-BY-4.0):** [benchmarks/support-docs-qa-mac-screenshots-2027](../benchmarks/support-docs-qa-mac-screenshots-2027/README.md) · [HTML Report](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/support-docs-qa-mac-screenshots-2027.html)
