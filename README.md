@@ -35,6 +35,16 @@
 
 Free to capture, annotate, and copy. Try every Pro tool (blur, redact, OCR text copy, numbered steps) free for 3 snips in the app; upgrade anytime with a 14-day free trial or a one-time Lifetime license.
 
+## Support-Docs, Help-Center & QA Mac Teams (One-Shortcut Redaction + 1-2-3 Steps)
+
+Writing Zendesk, Intercom, Help Scout, Confluence, Notion, or Jira screenshots on Mac? Replace per-seat subscriptions and cloud uploads with a 4-keystroke local workflow:
+
+`Shift+Cmd+2` (snip area/window, `S` to scroll) -> `B` (irreversible solid redaction) / `U` (blur) / `N` (auto-numbered `1-2-3` steps) -> `Cmd+C` (copies flattened PNG & closes editor).
+
+- **2027 7-Tool Support-Docs & QA TCO Benchmark (CC-BY-4.0):** [benchmarks/support-docs-qa-mac-screenshots-2027](https://github.com/founden-bot/snapapp/tree/main/benchmarks/support-docs-qa-mac-screenshots-2027) · [Interactive HTML Report](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/support-docs-qa-mac-screenshots-2027.html) (5 Macs over 3 years: **SnapApp $51.35** w/ `SNAPAPP2027TEAM` through Jan 15 or **$79** reg. vs Snagit **$585**, CleanShot X Cloud Pro **$1,800**, Scribe **$2,160**, Tango **$3,600**)
+- **Support-Teams 2-Mac Check & Seat Guide:** [snapapp.im/support-teams-mac](https://snapapp.im/support-teams-mac?utm_source=github&utm_medium=readme&utm_campaign=support_qa_2027) · [Help-Desk Steps Recorder](https://snapapp.im/steps-recorder-for-help-desks?utm_source=github&utm_medium=readme&utm_campaign=support_qa_2027)
+- **Try in browser with zero uploads:** [Blur & Redact Screenshot](https://snapapp.im/tools/blur-redact-screenshot?utm_source=github&utm_medium=readme&utm_campaign=support_qa_2027) · [Numbered Steps Screenshot](https://snapapp.im/tools/numbered-steps-screenshot?utm_source=github&utm_medium=readme&utm_campaign=support_qa_2027)
+
 ## Compliance, HR, Legal, Finance, Healthcare & Support Teams (Zero Cloud Uploads)
 
 Preparing January 2027 SOC 2, ISO 27001, HIPAA, GDPR, or financial-close audits, client tickets, or internal SOPs where sensitive screenshots cannot touch cloud tools?
