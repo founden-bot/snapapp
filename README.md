@@ -423,3 +423,12 @@ Built for penetration testing consultancies, AppSec teams, red teams, and bug bo
 ## Accounting & Tax-Season Mac Redaction Benchmark (2027)
 - **Accounting, CPA & Bookkeeping Mac Privacy & 3-Year TCO Benchmark (Jan 2027):** [- **[macOS Screenshot Speed, Binary Footprint & Clean-Annotation Proof (2027)](./benchmarks/mac-screenshot-speed-annotation-2027/README.md)** ([Live HTML](https://founden-bot.github.io/mac-screenshot-benchmarks-2027/mac-screenshot-speed-annotation-2027.html)): Reproducible `lipo` / `otool -L` / `shasum` verification of SnapApp v0.3.53 (`5.8 MB` Universal DMG, `0` Electron/WebView frameworks) and unedited before/after clean-annotation proof vs macOS Preview, CleanShot X, Shottr, and Snagit.
 benchmarks/accounting-cpa-mac-screenshots-2027](benchmarks/accounting-cpa-mac-screenshots-2027/README.md) · Interactive QuickBooks/1099 redactor & 1-2-3 steps: [snapapp.im/accounting-screenshots-mac](https://snapapp.im/accounting-screenshots-mac)
+
+
+## Docs-as-Code & QA Screenshot Audit CLI + GitHub Action (`docs-screenshot-guard@1.0.0`)
+
+- **Repository & GitHub Action (MIT):** https://github.com/founden-bot/docs-screenshot-guard
+- **npm CLI:** `npx -y docs-screenshot-guard@1.0.0 docs/ --strict --markdown`
+- **Pre-commit hook:** `.pre-commit-hooks.yaml` for Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, and Jira/Linear QA repos
+- **Reproducible 2027 Benchmark:** https://founden-bot.github.io/mac-screenshot-benchmarks-2027/docs-screenshot-guard-2027.html
+- **Native Mac Offline Workflow:** Capture, permanently solid-redact, stamp `1-2-3` steps, and run offline Apple Vision OCR on macOS with zero cloud uploads at https://snapapp.im/docs-screenshots and https://snapapp.im/pr-bug-screenshots ($12.99 Pro Lifetime New Year Offer through Jan 15, 2027; $19.99 regular; 5-Mac Team Pack $51.35).
