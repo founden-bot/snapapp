@@ -1,0 +1,87 @@
+{
+  "dataset": "Accounting, CPA & Bookkeeping Mac Screenshot Privacy & 3-Year TCO Benchmark (January 2027)",
+  "license": "CC-BY-4.0",
+  "verified_date": "2027-01-02",
+  "canonical_url": "https://snapapp.im/accounting-screenshots-mac",
+  "guide_url": "https://snapapp.im/blog/accounting-bookkeeping-mac-screenshots-without-cloud-leaks-2027",
+  "compliance_context": [
+    "IRS Publication 4557 (Safeguarding Taxpayer Data)",
+    "FTC Safeguards Rule (16 CFR Part 314)",
+    "AICPA Confidential Client Information Rule"
+  ],
+  "empirical_blur_recovery_note": "Ordinary blur (60/60) and pixelation (89/90) failed card-number recovery tests (https://snapapp.im/blog/read-back-a-pixelated-card-number); SSNs, EINs, and bank account numbers require irreversible solid blackout.",
+  "tools": [
+    {
+      "tool": "SnapApp Pro (5-Seat Firm Pack)",
+      "five_staff_3yr_usd": 51.35,
+      "regular_5seat_usd": 79.0,
+      "solo_lifetime_usd": 12.99,
+      "cloud_upload_required": false,
+      "solid_blackout": true,
+      "numbered_steps": true,
+      "offline_ocr": true,
+      "offline_pdf_redactor": true,
+      "ofx_qbo_opener": true
+    },
+    {
+      "tool": "CleanShot X Classic",
+      "five_staff_3yr_usd": 365.0,
+      "cloud_upload_required": false,
+      "solid_blackout": false,
+      "numbered_steps": true,
+      "offline_ocr": true,
+      "offline_pdf_redactor": false,
+      "ofx_qbo_opener": false
+    },
+    {
+      "tool": "CleanShot X Cloud Pro",
+      "five_staff_3yr_usd": 1800.0,
+      "cloud_upload_required": true,
+      "solid_blackout": false,
+      "numbered_steps": true,
+      "offline_ocr": true,
+      "offline_pdf_redactor": false,
+      "ofx_qbo_opener": false
+    },
+    {
+      "tool": "TechSmith Snagit Business",
+      "five_staff_3yr_usd": 720.0,
+      "cloud_upload_required": false,
+      "solid_blackout": false,
+      "numbered_steps": true,
+      "offline_ocr": true,
+      "offline_pdf_redactor": false,
+      "ofx_qbo_opener": false
+    },
+    {
+      "tool": "Scribe Pro Teams",
+      "five_staff_3yr_usd": 2160.0,
+      "cloud_upload_required": true,
+      "solid_blackout": false,
+      "numbered_steps": true,
+      "offline_ocr": false,
+      "offline_pdf_redactor": false,
+      "ofx_qbo_opener": false
+    },
+    {
+      "tool": "Tango Pro Teams",
+      "five_staff_3yr_usd": 3600.0,
+      "cloud_upload_required": true,
+      "solid_blackout": false,
+      "numbered_steps": true,
+      "offline_ocr": false,
+      "offline_pdf_redactor": false,
+      "ofx_qbo_opener": false
+    },
+    {
+      "tool": "Adobe Acrobat Pro Teams",
+      "five_staff_3yr_usd": 4318.2,
+      "cloud_upload_required": false,
+      "solid_blackout": true,
+      "numbered_steps": false,
+      "offline_ocr": false,
+      "offline_pdf_redactor": true,
+      "ofx_qbo_opener": false
+    }
+  ]
+}
