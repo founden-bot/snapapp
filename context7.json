@@ -3,7 +3,7 @@
   "url": "https://context7.com/founden-bot/snapapp",
   "public_key": "pk_JTpSG3EQjogOPmWAnXvkr",
   "projectTitle": "SnapApp: Snipping Tool for Mac & Offline PDF Redactor",
-  "description": "Native Mac and Windows screenshot utility plus 100% offline browser Permanent PDF Redactor (zero uploads, US/EU/JP PII auto-detection, destructive flattening, SHA-256 0-leak Proof Certificate), Redaction Leak Inspector, and 25 offline file openers (OFX, PST, MSG, Visio, Publisher, WordPerfect, Access). Everything stays on the user device. Includes 2027 Accounting/CPA/Bookkeeping offline Mac redaction & 3-year TCO benchmark.",
+  "description": "SnapApp v0.3.54 (6.1 MB Apple-notarized Mac DMG, Homebrew Cask): offline Apple Vision OCR auto-detection of API keys (Stripe, AWS, GitHub, Slack, Google, JWT), US SSNs & PII with 1-click permanent solid redaction, numbered QA steps, scrolling capture, 100% offline PDF redactor, and docs-screenshot-guard CI CLI.",
   "excludeFolders": [
     "vscode"
   ],
